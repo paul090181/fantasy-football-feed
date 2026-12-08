@@ -4,7 +4,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "487.81895637512ms",
+        "time": "428.7281036377ms",
         "users": {
           "0": {
             "user": [
@@ -1377,7 +1377,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "449.47504997253ms",
+        "time": "315.43183326721ms",
         "users": {
           "0": {
             "user": [
@@ -3776,7 +3776,7 @@
       }
     }
   },
-  "generated_at": "2026-12-07T14:01:21.222712Z",
+  "generated_at": "2026-12-08T03:42:41.701746Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -3823,7 +3823,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "57.864904403687ms",
+        "time": "36.596059799194ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429"
       }
@@ -4013,9 +4013,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796612476
                           }
@@ -4375,9 +4373,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605819
                           }
@@ -4618,9 +4614,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796600576
                           }
@@ -5101,6 +5095,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/34120"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Toe"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.34120"
                           },
                           {
@@ -5177,9 +5178,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796361019
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796668132
                           }
                         ],
                         {
@@ -5539,9 +5542,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796597039
                           }
@@ -5784,9 +5785,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796606965
                           }
@@ -5912,7 +5911,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796619567
+                            "player_notes_last_timestamp": 1796668059
                           }
                         ],
                         {
@@ -6032,9 +6031,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796610528
                           }
@@ -6065,7 +6062,7 @@
               }
             }
           ],
-          "time": "84.872961044312ms",
+          "time": "76.869010925293ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.1/roster"
         }
@@ -6253,9 +6250,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796596516
                           }
@@ -6374,9 +6369,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796602074
                           }
@@ -6739,9 +6732,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796613051
                           }
@@ -6987,9 +6978,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1795902846
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796698906
                           }
                         ],
                         {
@@ -7093,9 +7086,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796090899
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796694145
                           }
                         ],
                         {
@@ -7884,9 +7879,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605637
                           }
@@ -8130,9 +8123,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796596079
                           }
@@ -8417,7 +8408,7 @@
               }
             }
           ],
-          "time": "76.831817626953ms",
+          "time": "78.269958496094ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.10/roster"
         }
@@ -8616,7 +8607,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796651312
+                            "player_notes_last_timestamp": 1796674072
                           }
                         ],
                         {
@@ -8733,9 +8724,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796609540
                           }
@@ -8864,9 +8853,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796501611
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796687363
                           }
                         ],
                         {
@@ -9233,9 +9224,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796431566
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796682174
                           }
                         ],
                         {
@@ -9468,9 +9461,15 @@
                           },
                           [],
                           [],
-                          [],
-                          [],
-                          []
+                          {
+                            "has_player_notes": 1
+                          },
+                          {
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796693971
+                          }
                         ],
                         {
                           "selected_position": [
@@ -9892,9 +9891,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796607423
                           }
@@ -10020,7 +10017,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796596146
+                            "player_notes_last_timestamp": 1796682562
                           }
                         ],
                         {
@@ -10140,9 +10137,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796610293
                           }
@@ -10264,9 +10259,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796613174
                           }
@@ -10388,9 +10381,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796609872
                           }
@@ -10512,9 +10503,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605700
                           }
@@ -10766,7 +10755,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796611681
+                            "player_notes_last_timestamp": 1796676150
                           }
                         ],
                         {
@@ -10795,7 +10784,7 @@
               }
             }
           ],
-          "time": "93.502998352051ms",
+          "time": "74.558019638062ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.2/roster"
         }
@@ -10990,9 +10979,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796596447
                           }
@@ -11122,7 +11109,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796596354
+                            "player_notes_last_timestamp": 1796666675
                           }
                         ],
                         {
@@ -11242,9 +11229,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796613525
                           }
@@ -11409,8 +11394,8 @@
                             "url": "https://sports.yahoo.com/nfl/players/42812"
                           },
                           {
-                            "status": "Q",
-                            "status_full": "Questionable"
+                            "status": "D",
+                            "status_full": "Doubtful"
                           },
                           {
                             "injury_note": "Knee"
@@ -11499,7 +11484,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796586427
+                            "player_notes_last_timestamp": 1796675874
                           }
                         ],
                         {
@@ -11603,9 +11588,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796088731
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796694807
                           }
                         ],
                         {
@@ -12028,9 +12015,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796594861
                           }
@@ -12152,9 +12137,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796614823
                           }
@@ -12276,9 +12259,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796613815
                           }
@@ -12400,9 +12381,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796614339
                           }
@@ -12524,9 +12503,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796608151
                           }
@@ -12648,9 +12625,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796598842
                           }
@@ -12786,7 +12761,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796575024
+                            "player_notes_last_timestamp": 1796685231
                           }
                         ],
                         {
@@ -12920,7 +12895,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796587773
+                            "player_notes_last_timestamp": 1796688603
                           }
                         ],
                         {
@@ -12949,7 +12924,7 @@
               }
             }
           ],
-          "time": "77.028036117554ms",
+          "time": "90.283870697021ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.3/roster"
         }
@@ -13137,9 +13112,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796595691
                           }
@@ -13258,9 +13231,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796604281
                           }
@@ -13622,9 +13593,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796597513
                           }
@@ -13746,9 +13715,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796604071
                           }
@@ -14006,9 +13973,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1795981139
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796689215
                           }
                         ],
                         {
@@ -14675,9 +14644,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796603075
                           }
@@ -14799,9 +14766,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796606116
                           }
@@ -14923,9 +14888,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796608021
                           }
@@ -15044,9 +15007,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605929
                           }
@@ -15165,9 +15126,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796606726
                           }
@@ -15286,9 +15245,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796604782
                           }
@@ -15319,7 +15276,7 @@
               }
             }
           ],
-          "time": "83.10604095459ms",
+          "time": "83.317041397095ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.4/roster"
         }
@@ -15507,9 +15464,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796603768
                           }
@@ -15628,9 +15583,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796599366
                           }
@@ -15752,9 +15705,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796601506
                           }
@@ -15873,9 +15824,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796599614
                           }
@@ -16114,9 +16063,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796593975
                           }
@@ -16234,7 +16181,7 @@
                               "week": "13"
                             },
                             {
-                              "position": "K"
+                              "position": "BN"
                             },
                             {
                               "is_flex": 0
@@ -16545,9 +16492,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796597886
                           }
@@ -16801,9 +16746,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796601798
                           }
@@ -16925,9 +16868,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796595771
                           }
@@ -17049,9 +16990,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796596438
                           }
@@ -17295,9 +17234,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796597491
                           }
@@ -17419,9 +17356,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796592958
                           }
@@ -17452,7 +17387,7 @@
               }
             }
           ],
-          "time": "87.399005889893ms",
+          "time": "75.762987136841ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.5/roster"
         }
@@ -17640,9 +17575,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796602623
                           }
@@ -17761,9 +17694,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796597540
                           }
@@ -17885,9 +17816,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796612739
                           }
@@ -18006,9 +17935,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796593544
                           }
@@ -18114,9 +18041,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796089528
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796695943
                           }
                         ],
                         {
@@ -18641,9 +18570,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796607332
                           }
@@ -18765,9 +18692,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605444
                           }
@@ -19013,9 +18938,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796596487
                           }
@@ -19137,9 +19060,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796595376
                           }
@@ -19261,9 +19182,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796606447
                           }
@@ -19425,6 +19344,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/40042"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Thumb"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.40042"
                           },
                           {
@@ -19508,7 +19434,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796613654
+                            "player_notes_last_timestamp": 1796685770
                           }
                         ],
                         {
@@ -19537,7 +19463,7 @@
               }
             }
           ],
-          "time": "72.739124298096ms",
+          "time": "80.986022949219ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.6/roster"
         }
@@ -19768,6 +19694,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/41969"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Ankle"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.41969"
                           },
                           {
@@ -19848,7 +19781,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796614575
+                            "player_notes_last_timestamp": 1796672393
                           }
                         ],
                         {
@@ -19979,7 +19912,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796575278
+                            "player_notes_last_timestamp": 1796676852
                           }
                         ],
                         {
@@ -20099,9 +20032,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796602703
                           }
@@ -20227,7 +20158,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796598013
+                            "player_notes_last_timestamp": 1796660347
                           }
                         ],
                         {
@@ -20361,7 +20292,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796578156
+                            "player_notes_last_timestamp": 1796664642
                           }
                         ],
                         {
@@ -20465,9 +20396,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796090675
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796692412
                           }
                         ],
                         {
@@ -20890,9 +20823,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796598241
                           }
@@ -21136,9 +21067,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796601475
                           }
@@ -21260,9 +21189,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605470
                           }
@@ -21384,9 +21311,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796613093
                           }
@@ -21743,9 +21668,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796599660
                           }
@@ -21776,7 +21699,7 @@
               }
             }
           ],
-          "time": "82.809925079346ms",
+          "time": "73.490858078003ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.7/roster"
         }
@@ -21985,7 +21908,7 @@
                           ]
                         },
                         {
-                          "is_editable": 1
+                          "is_editable": 0
                         }
                       ]
                     },
@@ -22087,9 +22010,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796606621
                           }
@@ -22214,9 +22135,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796360120
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796668662
                           }
                         ],
                         {
@@ -22346,9 +22269,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796575333
                           }
@@ -22592,9 +22513,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796595122
                           }
@@ -22703,9 +22622,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796090133
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796693280
                           }
                         ],
                         {
@@ -23035,9 +22956,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796607248
                           }
@@ -23162,9 +23081,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796594279
                           }
@@ -23303,7 +23220,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796575092
+                            "player_notes_last_timestamp": 1796675828
                           }
                         ],
                         {
@@ -23426,9 +23343,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796607866
                           }
@@ -23553,9 +23468,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796593819
                           }
@@ -23677,9 +23590,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796600334
                           }
@@ -23834,7 +23745,7 @@
                           ]
                         },
                         {
-                          "is_editable": 1
+                          "is_editable": 0
                         }
                       ]
                     },
@@ -23980,7 +23891,7 @@
               }
             }
           ],
-          "time": "91.123104095459ms",
+          "time": "76.374053955078ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
         }
@@ -24168,9 +24079,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796594840
                           }
@@ -24289,9 +24198,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796592956
                           }
@@ -24466,6 +24373,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/40222"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Ankle"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.40222"
                           },
                           {
@@ -24549,7 +24463,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1796607275
+                            "player_notes_last_timestamp": 1796689301
                           }
                         ],
                         {
@@ -24669,9 +24583,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796599255
                           }
@@ -24797,9 +24709,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796575003
                           }
@@ -24902,9 +24812,15 @@
                           },
                           [],
                           [],
-                          [],
-                          [],
-                          []
+                          {
+                            "has_player_notes": 1
+                          },
+                          {
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1796694386
+                          }
                         ],
                         {
                           "selected_position": [
@@ -25224,9 +25140,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796598209
                           }
@@ -25348,9 +25262,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796606119
                           }
@@ -25472,9 +25384,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796604744
                           }
@@ -25718,9 +25628,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796605126
                           }
@@ -25839,9 +25747,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1796607172
                           }
@@ -26113,7 +26019,7 @@
               }
             }
           ],
-          "time": "83.778142929077ms",
+          "time": "72.115182876587ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.9/roster"
         }
@@ -27232,15 +27138,15 @@
                           {
                             "team_points": {
                               "coverage_type": "week",
-                              "total": "178.31",
+                              "total": "198.41",
                               "week": 13
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "207.24",
+                              "total": "207.07",
                               "week": 13
                             },
-                            "win_probability": 0.73
+                            "win_probability": 0.5700000000000001
                           }
                         ]
                       },
@@ -27336,7 +27242,7 @@
                               "total": "175.96",
                               "week": 13
                             },
-                            "win_probability": 0.27
+                            "win_probability": 0.42999999999999994
                           }
                         ]
                       },
@@ -27451,7 +27357,7 @@
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "168.48",
+                              "total": "168.17",
                               "week": 14
                             },
                             "win_probability": 0.30000000000000004
@@ -27547,7 +27453,7 @@
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "209.28",
+                              "total": "209.62",
                               "week": 14
                             },
                             "win_probability": 0.7
@@ -29428,7 +29334,7 @@
             }
           }
         ],
-        "time": "513.37790489197ms",
+        "time": "534.47890281677ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/matchups"
       }
@@ -29637,7 +29543,7 @@
                         ]
                       },
                       {
-                        "is_editable": 1
+                        "is_editable": 0
                       }
                     ]
                   },
@@ -29739,9 +29645,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796606621
                         }
@@ -29866,9 +29770,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1796360120
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1796668662
                         }
                       ],
                       {
@@ -29998,9 +29904,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796575333
                         }
@@ -30244,9 +30148,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796595122
                         }
@@ -30355,9 +30257,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1796090133
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1796693280
                         }
                       ],
                       {
@@ -30687,9 +30591,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796607248
                         }
@@ -30814,9 +30716,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796594279
                         }
@@ -30955,7 +30855,7 @@
                           "has_recent_player_notes": 1
                         },
                         {
-                          "player_notes_last_timestamp": 1796575092
+                          "player_notes_last_timestamp": 1796675828
                         }
                       ],
                       {
@@ -31078,9 +30978,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796607866
                         }
@@ -31205,9 +31103,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796593819
                         }
@@ -31329,9 +31225,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796600334
                         }
@@ -31486,7 +31380,7 @@
                         ]
                       },
                       {
-                        "is_editable": 1
+                        "is_editable": 0
                       }
                     ]
                   },
@@ -31632,7 +31526,7 @@
             }
           }
         ],
-        "time": "91.123104095459ms",
+        "time": "76.374053955078ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -31771,15 +31665,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "95.20",
+                                  "total": "110.49",
                                   "week": "13"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "184.39",
+                                  "total": "184.43",
                                   "week": "13"
                                 },
-                                "win_probability": 0.9
+                                "win_probability": 0.76
                               }
                             ]
                           },
@@ -31872,10 +31766,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "171.84",
+                                  "total": "171.82",
                                   "week": "13"
                                 },
-                                "win_probability": 0.09999999999999998
+                                "win_probability": 0.24
                               }
                             ]
                           },
@@ -31988,7 +31882,7 @@
                                   "total": "228.02",
                                   "week": "13"
                                 },
-                                "win_probability": 0.21999999999999997
+                                "win_probability": 0.74
                               }
                             ]
                           },
@@ -32076,15 +31970,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "152.47",
+                                  "total": "171.47",
                                   "week": "13"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "220.51",
+                                  "total": "220.81",
                                   "week": "13"
                                 },
-                                "win_probability": 0.78
+                                "win_probability": 0.26
                               }
                             ]
                           },
@@ -32194,7 +32088,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "225.56",
+                                  "total": "225.57",
                                   "week": "13"
                                 },
                                 "win_probability": 0
@@ -32398,15 +32292,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "139.60",
+                                  "total": "235.55",
                                   "week": "13"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "240.50",
+                                  "total": "239.34",
                                   "week": "13"
                                 },
-                                "win_probability": 0.35
+                                "win_probability": 0.54
                               }
                             ]
                           },
@@ -32494,15 +32388,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "220.41",
+                                  "total": "243.01",
                                   "week": "13"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "210.68",
+                                  "total": "210.81",
                                   "week": "13"
                                 },
-                                "win_probability": 0.65
+                                "win_probability": 0.45999999999999996
                               }
                             ]
                           },
@@ -32612,15 +32506,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "178.31",
+                                  "total": "198.41",
                                   "week": "13"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "207.24",
+                                  "total": "207.07",
                                   "week": "13"
                                 },
-                                "win_probability": 0.73
+                                "win_probability": 0.5700000000000001
                               }
                             ]
                           },
@@ -32716,7 +32610,7 @@
                                   "total": "175.96",
                                   "week": "13"
                                 },
-                                "win_probability": 0.27
+                                "win_probability": 0.42999999999999994
                               }
                             ]
                           },
@@ -32741,7 +32635,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "142.45200157166ms",
+        "time": "140.58494567871ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -34718,7 +34612,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "57.152986526489ms",
+        "time": "41.10312461853ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/settings"
       }
@@ -35861,7 +35755,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "86.951017379761ms",
+        "time": "95.876932144165ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -36750,7 +36644,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "86.498975753784ms",
+        "time": "83.364963531494ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/teams"
       }
@@ -38339,7 +38233,7 @@
                               }
                             },
                             {
-                              "editorial_team_abbr": "Den"
+                              "editorial_team_abbr": "Jax"
                             },
                             {
                               "display_position": "RB"
@@ -41488,7 +41382,7 @@
                               }
                             },
                             {
-                              "editorial_team_abbr": "Den"
+                              "editorial_team_abbr": "Jax"
                             },
                             {
                               "display_position": "RB"
@@ -42750,7 +42644,7 @@
                               }
                             },
                             {
-                              "editorial_team_abbr": "Den"
+                              "editorial_team_abbr": "Jax"
                             },
                             {
                               "display_position": "RB"
@@ -45881,7 +45775,7 @@
                               }
                             },
                             {
-                              "editorial_team_abbr": "Den"
+                              "editorial_team_abbr": "Jax"
                             },
                             {
                               "display_position": "RB"
@@ -56263,7 +56157,7 @@
                               }
                             },
                             {
-                              "editorial_team_abbr": "Den"
+                              "editorial_team_abbr": "Jax"
                             },
                             {
                               "display_position": "RB"
@@ -56773,7 +56667,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "98.505973815918ms",
+        "time": "110.00990867615ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
