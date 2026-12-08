@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T03:42:41.701746Z",
+  "generated_at": "2026-12-08T15:48:34.720489Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -51,7 +51,7 @@
             {
               "roster_adds": {
                 "coverage_type": "week",
-                "coverage_value": 13,
+                "coverage_value": 14,
                 "value": "0"
               }
             },
@@ -79,8 +79,8 @@
               "managers": [
                 {
                   "manager": {
-                    "felo_score": "804",
-                    "felo_tier": "platinum",
+                    "felo_score": "790",
+                    "felo_tier": "gold",
                     "guid": "--hidden--",
                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
                     "is_current_login": "1",
@@ -188,15 +188,21 @@
                         },
                         [],
                         [],
-                        [],
-                        [],
-                        []
+                        {
+                          "has_player_notes": 1
+                        },
+                        {
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1796706366
+                        }
                       ],
                       {
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "QB"
@@ -207,7 +213,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -318,7 +324,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "RB"
@@ -329,7 +335,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -445,7 +451,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "BN"
@@ -456,7 +462,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -482,8 +488,8 @@
                           "url": "https://sports.yahoo.com/nfl/players/41900"
                         },
                         {
-                          "status": "O",
-                          "status_full": "Out"
+                          "status": "Q",
+                          "status_full": "Questionable"
                         },
                         {
                           "injury_note": "Ankle"
@@ -544,9 +550,6 @@
                             },
                             {
                               "position": "W/R/T"
-                            },
-                            {
-                              "position": "IR"
                             }
                           ]
                         },
@@ -577,7 +580,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "BN"
@@ -588,7 +591,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -696,7 +699,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "BN"
@@ -707,7 +710,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -821,7 +824,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "BN"
@@ -832,7 +835,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -932,7 +935,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "K"
@@ -943,7 +946,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1037,7 +1040,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "OFF"
@@ -1048,7 +1051,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1142,7 +1145,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "DEF"
@@ -1153,7 +1156,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1264,7 +1267,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "RB"
@@ -1275,7 +1278,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1389,7 +1392,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "WR"
@@ -1400,7 +1403,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1426,8 +1429,8 @@
                           "url": "https://sports.yahoo.com/nfl/players/32703"
                         },
                         {
-                          "status": "O",
-                          "status_full": "Out"
+                          "status": "Q",
+                          "status_full": "Questionable"
                         },
                         {
                           "injury_note": "Hamstring"
@@ -1491,9 +1494,6 @@
                             },
                             {
                               "position": "W/R/T"
-                            },
-                            {
-                              "position": "IR"
                             }
                           ]
                         },
@@ -1526,7 +1526,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "WR"
@@ -1537,7 +1537,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1651,7 +1651,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "TE"
@@ -1662,7 +1662,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1776,7 +1776,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "W/T"
@@ -1787,7 +1787,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -1898,7 +1898,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "W/R/T"
@@ -1909,7 +1909,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -2033,7 +2033,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "BN"
@@ -2044,7 +2044,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -2146,9 +2146,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1796622266
                         }
@@ -2157,7 +2155,7 @@
                         "selected_position": [
                           {
                             "coverage_type": "week",
-                            "week": "13"
+                            "week": "14"
                           },
                           {
                             "position": "BN"
@@ -2168,7 +2166,7 @@
                         ]
                       },
                       {
-                        "is_editable": 0
+                        "is_editable": 1
                       }
                     ]
                   },
@@ -2186,11 +2184,11 @@
               "coverage_type": "week",
               "is_editable": 1,
               "is_prescoring": 0,
-              "week": 13
+              "week": 14
             }
           }
         ],
-        "time": "76.374053955078ms",
+        "time": "91.501951217651ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -2201,9 +2199,9 @@
         "league": [
           {
             "allow_add_to_dl_extra_pos": 0,
-            "current_week": 13,
+            "current_week": 14,
             "draft_status": "postdraft",
-            "edit_key": "13",
+            "edit_key": "14",
             "end_date": "2027-01-04",
             "end_week": "17",
             "felo_tier": "silver",
@@ -2218,7 +2216,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1796629940",
+            "league_update_timestamp": "1796716229",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 13,
             "max_teams": "10",
@@ -2287,8 +2285,8 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "1"
+                                    "coverage_value": 14,
+                                    "value": "0"
                                   }
                                 },
                                 [],
@@ -2313,7 +2311,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "561",
+                                        "felo_score": "563",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -2329,15 +2327,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "110.49",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "184.43",
-                                  "week": "13"
+                                  "total": "147.08",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.76
+                                "win_probability": 0.14
                               }
                             ]
                           },
@@ -2345,38 +2343,38 @@
                             "team": [
                               [
                                 {
-                                  "team_key": "470.l.677429.t.5"
+                                  "team_key": "470.l.677429.t.4"
                                 },
                                 {
-                                  "team_id": "5"
+                                  "team_id": "4"
                                 },
                                 {
-                                  "name": "Mr. Brightside"
+                                  "name": "Krak Attack"
                                 },
                                 [],
                                 {
-                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/5"
+                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/4"
                                 },
                                 {
                                   "team_logos": [
                                     {
                                       "team_logo": {
                                         "size": "large",
-                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/fed4699e08a873fcff16c813a49ecc38dbcf7725914966a5185b02cdde644777.jpg"
+                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/30235908456_195eaa2cc4.jpg"
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "previous_season_team_rank": 10
+                                  "previous_season_team_rank": 1
                                 },
                                 [],
                                 {
-                                  "waiver_priority": 1
+                                  "waiver_priority": 10
                                 },
                                 [],
                                 {
-                                  "number_of_moves": 7
+                                  "number_of_moves": 44
                                 },
                                 {
                                   "number_of_trades": 0
@@ -2384,7 +2382,7 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
+                                    "coverage_value": 14,
                                     "value": "0"
                                   }
                                 },
@@ -2394,11 +2392,11 @@
                                 },
                                 [],
                                 {
-                                  "draft_position": 2
+                                  "draft_position": 10
                                 },
                                 {
                                   "draft_grade": "D+",
-                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/5/draftrecap",
+                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/4/draftrecap",
                                   "has_draft_grade": 1
                                 },
                                 [],
@@ -2410,12 +2408,12 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "551",
-                                        "felo_tier": "bronze",
+                                        "felo_score": "858",
+                                        "felo_tier": "platinum",
                                         "guid": "--hidden--",
-                                        "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
-                                        "manager_id": "5",
-                                        "nickname": "Surly"
+                                        "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
+                                        "manager_id": "4",
+                                        "nickname": "DJWID"
                                       }
                                     }
                                   ]
@@ -2425,15 +2423,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "109.90",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "171.82",
-                                  "week": "13"
+                                  "total": "222.49",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.24
+                                "win_probability": 0.86
                               }
                             ]
                           },
@@ -2445,9 +2443,9 @@
                       "is_matchup_recap_available": 0,
                       "is_playoffs": "0",
                       "status": "midevent",
-                      "week": "13",
-                      "week_end": "2026-12-07",
-                      "week_start": "2026-12-01"
+                      "week": "14",
+                      "week_end": "2026-12-14",
+                      "week_start": "2026-12-08"
                     }
                   },
                   "1": {
@@ -2497,8 +2495,8 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "1"
+                                    "coverage_value": 14,
+                                    "value": "0"
                                   }
                                 },
                                 [],
@@ -2523,7 +2521,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "710",
+                                        "felo_score": "718",
                                         "felo_tier": "gold",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -2538,15 +2536,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "190.94",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "228.02",
-                                  "week": "13"
+                                  "total": "196.37",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.74
+                                "win_probability": 0.47
                               }
                             ]
                           },
@@ -2554,38 +2552,38 @@
                             "team": [
                               [
                                 {
-                                  "team_key": "470.l.677429.t.7"
+                                  "team_key": "470.l.677429.t.9"
                                 },
                                 {
-                                  "team_id": "7"
+                                  "team_id": "9"
                                 },
                                 {
-                                  "name": "Heather\u2019s meat sticks"
+                                  "name": "Show me your TDs!"
                                 },
                                 [],
                                 {
-                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/7"
+                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/9"
                                 },
                                 {
                                   "team_logos": [
                                     {
                                       "team_logo": {
                                         "size": "large",
-                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/df2f9ba83bf1d564d2158628ebe8278f3993ae2c68ea38ea7190576fdcf3c95b.jpg"
+                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/0341c75c8a0d4ce1e9fc48efea1588f6390ec96c0a8f02415117cdc4990164ba.jpg"
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "previous_season_team_rank": 3
+                                  "previous_season_team_rank": 6
                                 },
                                 [],
                                 {
-                                  "waiver_priority": 9
+                                  "waiver_priority": 7
                                 },
                                 [],
                                 {
-                                  "number_of_moves": 33
+                                  "number_of_moves": 11
                                 },
                                 {
                                   "number_of_trades": 0
@@ -2593,8 +2591,8 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "3"
+                                    "coverage_value": 14,
+                                    "value": "0"
                                   }
                                 },
                                 [],
@@ -2603,11 +2601,11 @@
                                 },
                                 [],
                                 {
-                                  "draft_position": 9
+                                  "draft_position": 5
                                 },
                                 {
-                                  "draft_grade": "C",
-                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/7/draftrecap",
+                                  "draft_grade": "A+",
+                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/9/draftrecap",
                                   "has_draft_grade": 1
                                 },
                                 [],
@@ -2619,12 +2617,12 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "595",
+                                        "felo_score": "585",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
-                                        "manager_id": "7",
-                                        "nickname": "Mike"
+                                        "manager_id": "9",
+                                        "nickname": "TheresaandJulie"
                                       }
                                     }
                                   ]
@@ -2634,15 +2632,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "171.47",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "220.81",
-                                  "week": "13"
+                                  "total": "201.33",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.26
+                                "win_probability": 0.53
                               }
                             ]
                           },
@@ -2654,9 +2652,9 @@
                       "is_matchup_recap_available": 0,
                       "is_playoffs": "0",
                       "status": "midevent",
-                      "week": "13",
-                      "week_end": "2026-12-07",
-                      "week_start": "2026-12-01"
+                      "week": "14",
+                      "week_end": "2026-12-14",
+                      "week_start": "2026-12-08"
                     }
                   },
                   "2": {
@@ -2706,8 +2704,8 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "2"
+                                    "coverage_value": 14,
+                                    "value": "0"
                                   }
                                 },
                                 [],
@@ -2732,7 +2730,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "636",
+                                        "felo_score": "601",
                                         "felo_tier": "silver",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -2747,15 +2745,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "211.47",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "225.57",
-                                  "week": "13"
+                                  "total": "223.86",
+                                  "week": "14"
                                 },
-                                "win_probability": 0
+                                "win_probability": 0.52
                               }
                             ]
                           },
@@ -2763,36 +2761,38 @@
                             "team": [
                               [
                                 {
-                                  "team_key": "470.l.677429.t.6"
+                                  "team_key": "470.l.677429.t.7"
                                 },
                                 {
-                                  "team_id": "6"
+                                  "team_id": "7"
                                 },
                                 {
-                                  "name": "Boutte Krak"
+                                  "name": "Heather\u2019s meat sticks"
                                 },
                                 [],
                                 {
-                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/6"
+                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/7"
                                 },
                                 {
                                   "team_logos": [
                                     {
                                       "team_logo": {
                                         "size": "large",
-                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/cae716228760f8fb307035f18d0fda66359708aa76096a1c9f2725efe98e1010.png"
+                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/df2f9ba83bf1d564d2158628ebe8278f3993ae2c68ea38ea7190576fdcf3c95b.jpg"
                                       }
                                     }
                                   ]
                                 },
-                                [],
-                                [],
                                 {
-                                  "waiver_priority": 6
+                                  "previous_season_team_rank": 3
                                 },
                                 [],
                                 {
-                                  "number_of_moves": 9
+                                  "waiver_priority": 9
+                                },
+                                [],
+                                {
+                                  "number_of_moves": 33
                                 },
                                 {
                                   "number_of_trades": 0
@@ -2800,23 +2800,21 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "1"
+                                    "coverage_value": 14,
+                                    "value": "0"
                                   }
                                 },
-                                {
-                                  "clinched_playoffs": 1
-                                },
+                                [],
                                 {
                                   "league_scoring_type": "head"
                                 },
                                 [],
                                 {
-                                  "draft_position": 3
+                                  "draft_position": 9
                                 },
                                 {
-                                  "draft_grade": "B-",
-                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/6/draftrecap",
+                                  "draft_grade": "C",
+                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/7/draftrecap",
                                   "has_draft_grade": 1
                                 },
                                 [],
@@ -2828,221 +2826,12 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "718",
-                                        "felo_tier": "gold",
-                                        "guid": "--hidden--",
-                                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
-                                        "manager_id": "6",
-                                        "nickname": "James"
-                                      }
-                                    }
-                                  ]
-                                },
-                                []
-                              ],
-                              {
-                                "team_points": {
-                                  "coverage_type": "week",
-                                  "total": "260.83",
-                                  "week": "13"
-                                },
-                                "team_projected_points": {
-                                  "coverage_type": "week",
-                                  "total": "217.83",
-                                  "week": "13"
-                                },
-                                "win_probability": 1
-                              }
-                            ]
-                          },
-                          "count": 2
-                        }
-                      },
-                      "is_consolation": "0",
-                      "is_matchup_of_the_week": "1",
-                      "is_matchup_recap_available": 0,
-                      "is_playoffs": "0",
-                      "status": "midevent",
-                      "week": "13",
-                      "week_end": "2026-12-07",
-                      "week_start": "2026-12-01"
-                    }
-                  },
-                  "3": {
-                    "matchup": {
-                      "0": {
-                        "teams": {
-                          "0": {
-                            "team": [
-                              [
-                                {
-                                  "team_key": "470.l.677429.t.4"
-                                },
-                                {
-                                  "team_id": "4"
-                                },
-                                {
-                                  "name": "Krak Attack"
-                                },
-                                [],
-                                {
-                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/4"
-                                },
-                                {
-                                  "team_logos": [
-                                    {
-                                      "team_logo": {
-                                        "size": "large",
-                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/30235908456_195eaa2cc4.jpg"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "previous_season_team_rank": 1
-                                },
-                                [],
-                                {
-                                  "waiver_priority": 10
-                                },
-                                [],
-                                {
-                                  "number_of_moves": 44
-                                },
-                                {
-                                  "number_of_trades": 0
-                                },
-                                {
-                                  "roster_adds": {
-                                    "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "5"
-                                  }
-                                },
-                                [],
-                                {
-                                  "league_scoring_type": "head"
-                                },
-                                [],
-                                {
-                                  "draft_position": 10
-                                },
-                                {
-                                  "draft_grade": "D+",
-                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/4/draftrecap",
-                                  "has_draft_grade": 1
-                                },
-                                [],
-                                [],
-                                [],
-                                [],
-                                [],
-                                {
-                                  "managers": [
-                                    {
-                                      "manager": {
-                                        "felo_score": "868",
-                                        "felo_tier": "platinum",
-                                        "guid": "--hidden--",
-                                        "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
-                                        "manager_id": "4",
-                                        "nickname": "DJWID"
-                                      }
-                                    }
-                                  ]
-                                },
-                                []
-                              ],
-                              {
-                                "team_points": {
-                                  "coverage_type": "week",
-                                  "total": "235.55",
-                                  "week": "13"
-                                },
-                                "team_projected_points": {
-                                  "coverage_type": "week",
-                                  "total": "239.34",
-                                  "week": "13"
-                                },
-                                "win_probability": 0.54
-                              }
-                            ]
-                          },
-                          "1": {
-                            "team": [
-                              [
-                                {
-                                  "team_key": "470.l.677429.t.9"
-                                },
-                                {
-                                  "team_id": "9"
-                                },
-                                {
-                                  "name": "Show me your TDs!"
-                                },
-                                [],
-                                {
-                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/9"
-                                },
-                                {
-                                  "team_logos": [
-                                    {
-                                      "team_logo": {
-                                        "size": "large",
-                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/0341c75c8a0d4ce1e9fc48efea1588f6390ec96c0a8f02415117cdc4990164ba.jpg"
-                                      }
-                                    }
-                                  ]
-                                },
-                                {
-                                  "previous_season_team_rank": 6
-                                },
-                                [],
-                                {
-                                  "waiver_priority": 7
-                                },
-                                [],
-                                {
-                                  "number_of_moves": 11
-                                },
-                                {
-                                  "number_of_trades": 0
-                                },
-                                {
-                                  "roster_adds": {
-                                    "coverage_type": "week",
-                                    "coverage_value": 13,
-                                    "value": "2"
-                                  }
-                                },
-                                [],
-                                {
-                                  "league_scoring_type": "head"
-                                },
-                                [],
-                                {
-                                  "draft_position": 5
-                                },
-                                {
-                                  "draft_grade": "A+",
-                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/9/draftrecap",
-                                  "has_draft_grade": 1
-                                },
-                                [],
-                                [],
-                                [],
-                                [],
-                                [],
-                                {
-                                  "managers": [
-                                    {
-                                      "manager": {
-                                        "felo_score": "579",
+                                        "felo_score": "591",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
-                                        "manager_id": "9",
-                                        "nickname": "TheresaandJulie"
+                                        "manager_id": "7",
+                                        "nickname": "Mike"
                                       }
                                     }
                                   ]
@@ -3052,15 +2841,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "243.01",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "210.81",
-                                  "week": "13"
+                                  "total": "218.71",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.45999999999999996
+                                "win_probability": 0.48
                               }
                             ]
                           },
@@ -3072,12 +2861,12 @@
                       "is_matchup_recap_available": 0,
                       "is_playoffs": "0",
                       "status": "midevent",
-                      "week": "13",
-                      "week_end": "2026-12-07",
-                      "week_start": "2026-12-01"
+                      "week": "14",
+                      "week_end": "2026-12-14",
+                      "week_start": "2026-12-08"
                     }
                   },
-                  "4": {
+                  "3": {
                     "matchup": {
                       "0": {
                         "teams": {
@@ -3085,40 +2874,38 @@
                             "team": [
                               [
                                 {
-                                  "team_key": "470.l.677429.t.8"
+                                  "team_key": "470.l.677429.t.5"
                                 },
                                 {
-                                  "team_id": "8"
+                                  "team_id": "5"
                                 },
                                 {
-                                  "name": "Tanks for Everything"
+                                  "name": "Mr. Brightside"
                                 },
+                                [],
                                 {
-                                  "is_owned_by_current_login": 1
-                                },
-                                {
-                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/8"
+                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/5"
                                 },
                                 {
                                   "team_logos": [
                                     {
                                       "team_logo": {
                                         "size": "large",
-                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36518841260_5e2702.jpg"
+                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/fed4699e08a873fcff16c813a49ecc38dbcf7725914966a5185b02cdde644777.jpg"
                                       }
                                     }
                                   ]
                                 },
                                 {
-                                  "previous_season_team_rank": 7
+                                  "previous_season_team_rank": 10
                                 },
                                 [],
                                 {
-                                  "waiver_priority": 4
+                                  "waiver_priority": 1
                                 },
                                 [],
                                 {
-                                  "number_of_moves": 19
+                                  "number_of_moves": 7
                                 },
                                 {
                                   "number_of_trades": 0
@@ -3126,23 +2913,21 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
+                                    "coverage_value": 14,
                                     "value": "0"
                                   }
                                 },
-                                {
-                                  "clinched_playoffs": 1
-                                },
+                                [],
                                 {
                                   "league_scoring_type": "head"
                                 },
                                 [],
                                 {
-                                  "draft_position": 6
+                                  "draft_position": 2
                                 },
                                 {
-                                  "draft_grade": "A",
-                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/8/draftrecap",
+                                  "draft_grade": "D+",
+                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/5/draftrecap",
                                   "has_draft_grade": 1
                                 },
                                 [],
@@ -3154,13 +2939,12 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "804",
-                                        "felo_tier": "platinum",
+                                        "felo_score": "546",
+                                        "felo_tier": "bronze",
                                         "guid": "--hidden--",
-                                        "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
-                                        "is_current_login": "1",
-                                        "manager_id": "8",
-                                        "nickname": "Paul"
+                                        "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
+                                        "manager_id": "5",
+                                        "nickname": "Surly"
                                       }
                                     }
                                   ]
@@ -3170,15 +2954,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "198.41",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "207.07",
-                                  "week": "13"
+                                  "total": "167.85",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.5700000000000001
+                                "win_probability": 0.4
                               }
                             ]
                           },
@@ -3225,7 +3009,7 @@
                                 {
                                   "roster_adds": {
                                     "coverage_type": "week",
-                                    "coverage_value": 13,
+                                    "coverage_value": 14,
                                     "value": "0"
                                   }
                                 },
@@ -3251,7 +3035,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "576",
+                                        "felo_score": "581",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -3266,15 +3050,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "201.94",
-                                  "week": "13"
+                                  "total": "0.00",
+                                  "week": "14"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "175.96",
-                                  "week": "13"
+                                  "total": "184.36",
+                                  "week": "14"
                                 },
-                                "win_probability": 0.42999999999999994
+                                "win_probability": 0.6
                               }
                             ]
                           },
@@ -3286,20 +3070,234 @@
                       "is_matchup_recap_available": 0,
                       "is_playoffs": "0",
                       "status": "midevent",
-                      "week": "13",
-                      "week_end": "2026-12-07",
-                      "week_start": "2026-12-01"
+                      "week": "14",
+                      "week_end": "2026-12-14",
+                      "week_start": "2026-12-08"
+                    }
+                  },
+                  "4": {
+                    "matchup": {
+                      "0": {
+                        "teams": {
+                          "0": {
+                            "team": [
+                              [
+                                {
+                                  "team_key": "470.l.677429.t.6"
+                                },
+                                {
+                                  "team_id": "6"
+                                },
+                                {
+                                  "name": "Boutte Krak"
+                                },
+                                [],
+                                {
+                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/6"
+                                },
+                                {
+                                  "team_logos": [
+                                    {
+                                      "team_logo": {
+                                        "size": "large",
+                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/cae716228760f8fb307035f18d0fda66359708aa76096a1c9f2725efe98e1010.png"
+                                      }
+                                    }
+                                  ]
+                                },
+                                [],
+                                [],
+                                {
+                                  "waiver_priority": 6
+                                },
+                                [],
+                                {
+                                  "number_of_moves": 9
+                                },
+                                {
+                                  "number_of_trades": 0
+                                },
+                                {
+                                  "roster_adds": {
+                                    "coverage_type": "week",
+                                    "coverage_value": 14,
+                                    "value": "0"
+                                  }
+                                },
+                                {
+                                  "clinched_playoffs": 1
+                                },
+                                {
+                                  "league_scoring_type": "head"
+                                },
+                                [],
+                                {
+                                  "draft_position": 3
+                                },
+                                {
+                                  "draft_grade": "B-",
+                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/6/draftrecap",
+                                  "has_draft_grade": 1
+                                },
+                                [],
+                                [],
+                                [],
+                                [],
+                                [],
+                                {
+                                  "managers": [
+                                    {
+                                      "manager": {
+                                        "felo_score": "733",
+                                        "felo_tier": "gold",
+                                        "guid": "--hidden--",
+                                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                                        "manager_id": "6",
+                                        "nickname": "James"
+                                      }
+                                    }
+                                  ]
+                                },
+                                []
+                              ],
+                              {
+                                "team_points": {
+                                  "coverage_type": "week",
+                                  "total": "0.00",
+                                  "week": "14"
+                                },
+                                "team_projected_points": {
+                                  "coverage_type": "week",
+                                  "total": "211.55",
+                                  "week": "14"
+                                },
+                                "win_probability": 0.72
+                              }
+                            ]
+                          },
+                          "1": {
+                            "team": [
+                              [
+                                {
+                                  "team_key": "470.l.677429.t.8"
+                                },
+                                {
+                                  "team_id": "8"
+                                },
+                                {
+                                  "name": "Tanks for Everything"
+                                },
+                                {
+                                  "is_owned_by_current_login": 1
+                                },
+                                {
+                                  "url": "https://football.fantasysports.yahoo.com/f1/677429/8"
+                                },
+                                {
+                                  "team_logos": [
+                                    {
+                                      "team_logo": {
+                                        "size": "large",
+                                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/36518841260_5e2702.jpg"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "previous_season_team_rank": 7
+                                },
+                                [],
+                                {
+                                  "waiver_priority": 4
+                                },
+                                [],
+                                {
+                                  "number_of_moves": 19
+                                },
+                                {
+                                  "number_of_trades": 0
+                                },
+                                {
+                                  "roster_adds": {
+                                    "coverage_type": "week",
+                                    "coverage_value": 14,
+                                    "value": "0"
+                                  }
+                                },
+                                {
+                                  "clinched_playoffs": 1
+                                },
+                                {
+                                  "league_scoring_type": "head"
+                                },
+                                [],
+                                {
+                                  "draft_position": 6
+                                },
+                                {
+                                  "draft_grade": "A",
+                                  "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/8/draftrecap",
+                                  "has_draft_grade": 1
+                                },
+                                [],
+                                [],
+                                [],
+                                [],
+                                [],
+                                {
+                                  "managers": [
+                                    {
+                                      "manager": {
+                                        "felo_score": "790",
+                                        "felo_tier": "gold",
+                                        "guid": "--hidden--",
+                                        "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
+                                        "is_current_login": "1",
+                                        "manager_id": "8",
+                                        "nickname": "Paul"
+                                      }
+                                    }
+                                  ]
+                                },
+                                []
+                              ],
+                              {
+                                "team_points": {
+                                  "coverage_type": "week",
+                                  "total": "0.00",
+                                  "week": "14"
+                                },
+                                "team_projected_points": {
+                                  "coverage_type": "week",
+                                  "total": "165.16",
+                                  "week": "14"
+                                },
+                                "win_probability": 0.28
+                              }
+                            ]
+                          },
+                          "count": 2
+                        }
+                      },
+                      "is_consolation": "0",
+                      "is_matchup_of_the_week": "1",
+                      "is_matchup_recap_available": 0,
+                      "is_playoffs": "0",
+                      "status": "midevent",
+                      "week": "14",
+                      "week_end": "2026-12-14",
+                      "week_start": "2026-12-08"
                     }
                   },
                   "count": 5
                 }
               },
-              "week": 13
+              "week": 14
             }
           }
         ],
         "refresh_rate": "30",
-        "time": "140.58494567871ms",
+        "time": "112.30492591858ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -3310,9 +3308,9 @@
         "league": [
           {
             "allow_add_to_dl_extra_pos": 0,
-            "current_week": 13,
+            "current_week": 14,
             "draft_status": "postdraft",
-            "edit_key": "13",
+            "edit_key": "14",
             "end_date": "2027-01-04",
             "end_week": "17",
             "felo_tier": "silver",
@@ -3327,7 +3325,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1796629940",
+            "league_update_timestamp": "1796716229",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 13,
             "max_teams": "10",
@@ -3394,7 +3392,7 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
+                            "coverage_value": 14,
                             "value": "0"
                           }
                         },
@@ -3422,8 +3420,8 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "804",
-                                "felo_tier": "platinum",
+                                "felo_score": "790",
+                                "felo_tier": "gold",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
                                 "is_current_login": "1",
@@ -3439,24 +3437,24 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "2955.50"
+                          "total": "3154.91"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
-                            "losses": "2",
-                            "percentage": ".833",
+                            "losses": "3",
+                            "percentage": ".769",
                             "ties": 0,
                             "wins": "10"
                           },
                           "playoff_seed": "1",
-                          "points_against": 2487.3500000000004,
-                          "points_for": "2955.50",
+                          "points_against": 2689.2900000000004,
+                          "points_for": "3154.91",
                           "rank": "1",
                           "streak": {
-                            "type": "win",
-                            "value": "8"
+                            "type": "loss",
+                            "value": "1"
                           }
                         }
                       }
@@ -3503,8 +3501,8 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "1"
+                            "coverage_value": 14,
+                            "value": "0"
                           }
                         },
                         {
@@ -3531,7 +3529,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "718",
+                                "felo_score": "733",
                                 "felo_tier": "gold",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -3547,24 +3545,24 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "2812.10"
+                          "total": "3072.93"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
                             "losses": "3",
-                            "percentage": ".750",
+                            "percentage": ".769",
                             "ties": 0,
-                            "wins": "9"
+                            "wins": "10"
                           },
                           "playoff_seed": "2",
-                          "points_against": 2420.17,
-                          "points_for": "2812.10",
+                          "points_against": 2631.64,
+                          "points_for": "3072.93",
                           "rank": "2",
                           "streak": {
                             "type": "win",
-                            "value": "4"
+                            "value": "5"
                           }
                         }
                       }
@@ -3613,8 +3611,8 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "5"
+                            "coverage_value": 14,
+                            "value": "0"
                           }
                         },
                         [],
@@ -3639,7 +3637,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "868",
+                                "felo_score": "858",
                                 "felo_tier": "platinum",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
@@ -3655,246 +3653,30 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "3009.27"
+                          "total": "3252.24"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
-                            "losses": "5",
-                            "percentage": ".583",
+                            "losses": "6",
+                            "percentage": ".538",
                             "ties": 0,
                             "wins": "7"
                           },
                           "playoff_seed": "3",
-                          "points_against": 2721.9900000000002,
-                          "points_for": "3009.27",
+                          "points_against": 2965,
+                          "points_for": "3252.24",
                           "rank": "3",
                           "streak": {
                             "type": "loss",
-                            "value": "1"
+                            "value": "2"
                           }
                         }
                       }
                     ]
                   },
                   "3": {
-                    "team": [
-                      [
-                        {
-                          "team_key": "470.l.677429.t.7"
-                        },
-                        {
-                          "team_id": "7"
-                        },
-                        {
-                          "name": "Heather\u2019s meat sticks"
-                        },
-                        [],
-                        {
-                          "url": "https://football.fantasysports.yahoo.com/f1/677429/7"
-                        },
-                        {
-                          "team_logos": [
-                            {
-                              "team_logo": {
-                                "size": "large",
-                                "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/df2f9ba83bf1d564d2158628ebe8278f3993ae2c68ea38ea7190576fdcf3c95b.jpg"
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "previous_season_team_rank": 3
-                        },
-                        [],
-                        {
-                          "waiver_priority": 9
-                        },
-                        [],
-                        {
-                          "number_of_moves": 33
-                        },
-                        {
-                          "number_of_trades": 0
-                        },
-                        {
-                          "roster_adds": {
-                            "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "3"
-                          }
-                        },
-                        [],
-                        {
-                          "league_scoring_type": "head"
-                        },
-                        [],
-                        {
-                          "draft_position": 9
-                        },
-                        {
-                          "draft_grade": "C",
-                          "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/7/draftrecap",
-                          "has_draft_grade": 1
-                        },
-                        [],
-                        [],
-                        [],
-                        [],
-                        [],
-                        {
-                          "managers": [
-                            {
-                              "manager": {
-                                "felo_score": "595",
-                                "felo_tier": "bronze",
-                                "guid": "--hidden--",
-                                "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
-                                "manager_id": "7",
-                                "nickname": "Mike"
-                              }
-                            }
-                          ]
-                        },
-                        []
-                      ],
-                      {
-                        "team_points": {
-                          "coverage_type": "season",
-                          "season": "2026",
-                          "total": "2659.91"
-                        }
-                      },
-                      {
-                        "team_standings": {
-                          "outcome_totals": {
-                            "losses": "6",
-                            "percentage": ".500",
-                            "ties": 0,
-                            "wins": "6"
-                          },
-                          "playoff_seed": "4",
-                          "points_against": 2666.06,
-                          "points_for": "2659.91",
-                          "rank": "4",
-                          "streak": {
-                            "type": "win",
-                            "value": "1"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  "4": {
-                    "team": [
-                      [
-                        {
-                          "team_key": "470.l.677429.t.3"
-                        },
-                        {
-                          "team_id": "3"
-                        },
-                        {
-                          "name": "HUGE LOUIE"
-                        },
-                        [],
-                        {
-                          "url": "https://football.fantasysports.yahoo.com/f1/677429/3"
-                        },
-                        {
-                          "team_logos": [
-                            {
-                              "team_logo": {
-                                "size": "large",
-                                "url": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png"
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "previous_season_team_rank": 2
-                        },
-                        [],
-                        {
-                          "waiver_priority": 5
-                        },
-                        [],
-                        {
-                          "number_of_moves": 38
-                        },
-                        {
-                          "number_of_trades": 0
-                        },
-                        {
-                          "roster_adds": {
-                            "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "2"
-                          }
-                        },
-                        [],
-                        {
-                          "league_scoring_type": "head"
-                        },
-                        [],
-                        {
-                          "draft_position": 1
-                        },
-                        {
-                          "draft_grade": "C-",
-                          "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/3/draftrecap",
-                          "has_draft_grade": 1
-                        },
-                        [],
-                        [],
-                        [],
-                        [],
-                        [],
-                        {
-                          "managers": [
-                            {
-                              "manager": {
-                                "felo_score": "636",
-                                "felo_tier": "silver",
-                                "guid": "--hidden--",
-                                "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
-                                "manager_id": "3",
-                                "nickname": "Julie"
-                              }
-                            }
-                          ]
-                        },
-                        []
-                      ],
-                      {
-                        "team_points": {
-                          "coverage_type": "season",
-                          "season": "2026",
-                          "total": "2607.94"
-                        }
-                      },
-                      {
-                        "team_standings": {
-                          "outcome_totals": {
-                            "losses": "6",
-                            "percentage": ".500",
-                            "ties": 0,
-                            "wins": "6"
-                          },
-                          "playoff_seed": "5",
-                          "points_against": 2723.5500000000006,
-                          "points_for": "2607.94",
-                          "rank": "5",
-                          "streak": {
-                            "type": "win",
-                            "value": "1"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  "5": {
                     "team": [
                       [
                         {
@@ -3937,8 +3719,8 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "1"
+                            "coverage_value": 14,
+                            "value": "0"
                           }
                         },
                         [],
@@ -3963,7 +3745,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "561",
+                                "felo_score": "563",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -3980,30 +3762,30 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "2531.50"
+                          "total": "2647.89"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
                             "losses": "6",
-                            "percentage": ".500",
+                            "percentage": ".538",
                             "ties": 0,
-                            "wins": "6"
+                            "wins": "7"
                           },
-                          "playoff_seed": "6",
-                          "points_against": 2639.88,
-                          "points_for": "2531.50",
-                          "rank": "6",
+                          "playoff_seed": "4",
+                          "points_against": 2749.78,
+                          "points_for": "2647.89",
+                          "rank": "4",
                           "streak": {
-                            "type": "loss",
+                            "type": "win",
                             "value": "1"
                           }
                         }
                       }
                     ]
                   },
-                  "6": {
+                  "4": {
                     "team": [
                       [
                         {
@@ -4046,8 +3828,8 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "2"
+                            "coverage_value": 14,
+                            "value": "0"
                           }
                         },
                         [],
@@ -4072,7 +3854,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "579",
+                                "felo_score": "585",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -4088,23 +3870,239 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "2647.21"
+                          "total": "2890.22"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
                             "losses": "7",
-                            "percentage": ".417",
+                            "percentage": ".462",
                             "ties": 0,
-                            "wins": "5"
+                            "wins": "6"
                           },
-                          "playoff_seed": "7",
-                          "points_against": 2702.7599999999998,
-                          "points_for": "2647.21",
-                          "rank": "7",
+                          "playoff_seed": "5",
+                          "points_against": 2945.7299999999996,
+                          "points_for": "2890.22",
+                          "rank": "5",
                           "streak": {
                             "type": "win",
+                            "value": "2"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "5": {
+                    "team": [
+                      [
+                        {
+                          "team_key": "470.l.677429.t.7"
+                        },
+                        {
+                          "team_id": "7"
+                        },
+                        {
+                          "name": "Heather\u2019s meat sticks"
+                        },
+                        [],
+                        {
+                          "url": "https://football.fantasysports.yahoo.com/f1/677429/7"
+                        },
+                        {
+                          "team_logos": [
+                            {
+                              "team_logo": {
+                                "size": "large",
+                                "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/df2f9ba83bf1d564d2158628ebe8278f3993ae2c68ea38ea7190576fdcf3c95b.jpg"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "previous_season_team_rank": 3
+                        },
+                        [],
+                        {
+                          "waiver_priority": 9
+                        },
+                        [],
+                        {
+                          "number_of_moves": 33
+                        },
+                        {
+                          "number_of_trades": 0
+                        },
+                        {
+                          "roster_adds": {
+                            "coverage_type": "week",
+                            "coverage_value": 14,
+                            "value": "0"
+                          }
+                        },
+                        [],
+                        {
+                          "league_scoring_type": "head"
+                        },
+                        [],
+                        {
+                          "draft_position": 9
+                        },
+                        {
+                          "draft_grade": "C",
+                          "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/7/draftrecap",
+                          "has_draft_grade": 1
+                        },
+                        [],
+                        [],
+                        [],
+                        [],
+                        [],
+                        {
+                          "managers": [
+                            {
+                              "manager": {
+                                "felo_score": "591",
+                                "felo_tier": "bronze",
+                                "guid": "--hidden--",
+                                "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                                "manager_id": "7",
+                                "nickname": "Mike"
+                              }
+                            }
+                          ]
+                        },
+                        []
+                      ],
+                      {
+                        "team_points": {
+                          "coverage_type": "season",
+                          "season": "2026",
+                          "total": "2831.38"
+                        }
+                      },
+                      {
+                        "team_standings": {
+                          "outcome_totals": {
+                            "losses": "7",
+                            "percentage": ".462",
+                            "ties": 0,
+                            "wins": "6"
+                          },
+                          "playoff_seed": "6",
+                          "points_against": 2858,
+                          "points_for": "2831.38",
+                          "rank": "6",
+                          "streak": {
+                            "type": "loss",
+                            "value": "1"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "6": {
+                    "team": [
+                      [
+                        {
+                          "team_key": "470.l.677429.t.3"
+                        },
+                        {
+                          "team_id": "3"
+                        },
+                        {
+                          "name": "HUGE LOUIE"
+                        },
+                        [],
+                        {
+                          "url": "https://football.fantasysports.yahoo.com/f1/677429/3"
+                        },
+                        {
+                          "team_logos": [
+                            {
+                              "team_logo": {
+                                "size": "large",
+                                "url": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_3.png"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "previous_season_team_rank": 2
+                        },
+                        [],
+                        {
+                          "waiver_priority": 5
+                        },
+                        [],
+                        {
+                          "number_of_moves": 38
+                        },
+                        {
+                          "number_of_trades": 0
+                        },
+                        {
+                          "roster_adds": {
+                            "coverage_type": "week",
+                            "coverage_value": 14,
+                            "value": "0"
+                          }
+                        },
+                        [],
+                        {
+                          "league_scoring_type": "head"
+                        },
+                        [],
+                        {
+                          "draft_position": 1
+                        },
+                        {
+                          "draft_grade": "C-",
+                          "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/3/draftrecap",
+                          "has_draft_grade": 1
+                        },
+                        [],
+                        [],
+                        [],
+                        [],
+                        [],
+                        {
+                          "managers": [
+                            {
+                              "manager": {
+                                "felo_score": "601",
+                                "felo_tier": "silver",
+                                "guid": "--hidden--",
+                                "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                                "manager_id": "3",
+                                "nickname": "Julie"
+                              }
+                            }
+                          ]
+                        },
+                        []
+                      ],
+                      {
+                        "team_points": {
+                          "coverage_type": "season",
+                          "season": "2026",
+                          "total": "2819.41"
+                        }
+                      },
+                      {
+                        "team_standings": {
+                          "outcome_totals": {
+                            "losses": "7",
+                            "percentage": ".462",
+                            "ties": 0,
+                            "wins": "6"
+                          },
+                          "playoff_seed": "7",
+                          "points_against": 2984.3800000000006,
+                          "points_for": "2819.41",
+                          "rank": "7",
+                          "streak": {
+                            "type": "loss",
                             "value": "1"
                           }
                         }
@@ -4154,7 +4152,7 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
+                            "coverage_value": 14,
                             "value": "0"
                           }
                         },
@@ -4180,7 +4178,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "576",
+                                "felo_score": "581",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -4196,138 +4194,30 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "2426.30"
+                          "total": "2628.24"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
                             "losses": "7",
-                            "percentage": ".417",
+                            "percentage": ".462",
                             "ties": 0,
-                            "wins": "5"
+                            "wins": "6"
                           },
                           "playoff_seed": "8",
-                          "points_against": 2653.43,
-                          "points_for": "2426.30",
+                          "points_against": 2852.8399999999997,
+                          "points_for": "2628.24",
                           "rank": "8",
                           "streak": {
-                            "type": "loss",
-                            "value": "3"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  "8": {
-                    "team": [
-                      [
-                        {
-                          "team_key": "470.l.677429.t.5"
-                        },
-                        {
-                          "team_id": "5"
-                        },
-                        {
-                          "name": "Mr. Brightside"
-                        },
-                        [],
-                        {
-                          "url": "https://football.fantasysports.yahoo.com/f1/677429/5"
-                        },
-                        {
-                          "team_logos": [
-                            {
-                              "team_logo": {
-                                "size": "large",
-                                "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/fed4699e08a873fcff16c813a49ecc38dbcf7725914966a5185b02cdde644777.jpg"
-                              }
-                            }
-                          ]
-                        },
-                        {
-                          "previous_season_team_rank": 10
-                        },
-                        [],
-                        {
-                          "waiver_priority": 1
-                        },
-                        [],
-                        {
-                          "number_of_moves": 7
-                        },
-                        {
-                          "number_of_trades": 0
-                        },
-                        {
-                          "roster_adds": {
-                            "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "0"
-                          }
-                        },
-                        [],
-                        {
-                          "league_scoring_type": "head"
-                        },
-                        [],
-                        {
-                          "draft_position": 2
-                        },
-                        {
-                          "draft_grade": "D+",
-                          "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/5/draftrecap",
-                          "has_draft_grade": 1
-                        },
-                        [],
-                        [],
-                        [],
-                        [],
-                        [],
-                        {
-                          "managers": [
-                            {
-                              "manager": {
-                                "felo_score": "551",
-                                "felo_tier": "bronze",
-                                "guid": "--hidden--",
-                                "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
-                                "manager_id": "5",
-                                "nickname": "Surly"
-                              }
-                            }
-                          ]
-                        },
-                        []
-                      ],
-                      {
-                        "team_points": {
-                          "coverage_type": "season",
-                          "season": "2026",
-                          "total": "2428.92"
-                        }
-                      },
-                      {
-                        "team_standings": {
-                          "outcome_totals": {
-                            "losses": "9",
-                            "percentage": ".250",
-                            "ties": 0,
-                            "wins": "3"
-                          },
-                          "playoff_seed": "9",
-                          "points_against": 2765.3199999999997,
-                          "points_for": "2428.92",
-                          "rank": "9",
-                          "streak": {
-                            "type": "loss",
+                            "type": "win",
                             "value": "1"
                           }
                         }
                       }
                     ]
                   },
-                  "9": {
+                  "8": {
                     "team": [
                       [
                         {
@@ -4370,8 +4260,8 @@
                         {
                           "roster_adds": {
                             "coverage_type": "week",
-                            "coverage_value": 13,
-                            "value": "1"
+                            "coverage_value": 14,
+                            "value": "0"
                           }
                         },
                         [],
@@ -4396,7 +4286,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "710",
+                                "felo_score": "718",
                                 "felo_tier": "gold",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -4412,24 +4302,132 @@
                         "team_points": {
                           "coverage_type": "season",
                           "season": "2026",
-                          "total": "2369.87"
+                          "total": "2561.81"
                         }
                       },
                       {
                         "team_standings": {
                           "outcome_totals": {
                             "losses": "9",
-                            "percentage": ".250",
+                            "percentage": ".308",
+                            "ties": 0,
+                            "wins": "4"
+                          },
+                          "playoff_seed": "9",
+                          "points_against": 2839.4799999999996,
+                          "points_for": "2561.81",
+                          "rank": "9",
+                          "streak": {
+                            "type": "win",
+                            "value": "1"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  "9": {
+                    "team": [
+                      [
+                        {
+                          "team_key": "470.l.677429.t.5"
+                        },
+                        {
+                          "team_id": "5"
+                        },
+                        {
+                          "name": "Mr. Brightside"
+                        },
+                        [],
+                        {
+                          "url": "https://football.fantasysports.yahoo.com/f1/677429/5"
+                        },
+                        {
+                          "team_logos": [
+                            {
+                              "team_logo": {
+                                "size": "large",
+                                "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/fed4699e08a873fcff16c813a49ecc38dbcf7725914966a5185b02cdde644777.jpg"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "previous_season_team_rank": 10
+                        },
+                        [],
+                        {
+                          "waiver_priority": 1
+                        },
+                        [],
+                        {
+                          "number_of_moves": 7
+                        },
+                        {
+                          "number_of_trades": 0
+                        },
+                        {
+                          "roster_adds": {
+                            "coverage_type": "week",
+                            "coverage_value": 14,
+                            "value": "0"
+                          }
+                        },
+                        [],
+                        {
+                          "league_scoring_type": "head"
+                        },
+                        [],
+                        {
+                          "draft_position": 2
+                        },
+                        {
+                          "draft_grade": "D+",
+                          "draft_recap_url": "https://football.fantasysports.yahoo.com/f1/677429/5/draftrecap",
+                          "has_draft_grade": 1
+                        },
+                        [],
+                        [],
+                        [],
+                        [],
+                        [],
+                        {
+                          "managers": [
+                            {
+                              "manager": {
+                                "felo_score": "546",
+                                "felo_tier": "bronze",
+                                "guid": "--hidden--",
+                                "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
+                                "manager_id": "5",
+                                "nickname": "Surly"
+                              }
+                            }
+                          ]
+                        },
+                        []
+                      ],
+                      {
+                        "team_points": {
+                          "coverage_type": "season",
+                          "season": "2026",
+                          "total": "2538.82"
+                        }
+                      },
+                      {
+                        "team_standings": {
+                          "outcome_totals": {
+                            "losses": "10",
+                            "percentage": ".231",
                             "ties": 0,
                             "wins": "3"
                           },
                           "playoff_seed": "10",
-                          "points_against": 2668.0099999999998,
-                          "points_for": "2369.87",
+                          "points_against": 2881.7099999999996,
+                          "points_for": "2538.82",
                           "rank": "10",
                           "streak": {
                             "type": "loss",
-                            "value": "3"
+                            "value": "2"
                           }
                         }
                       }
@@ -4442,7 +4440,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "95.876932144165ms",
+        "time": "104.36296463013ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -4453,9 +4451,9 @@
         "league": [
           {
             "allow_add_to_dl_extra_pos": 0,
-            "current_week": 13,
+            "current_week": 14,
             "draft_status": "postdraft",
-            "edit_key": "13",
+            "edit_key": "14",
             "end_date": "2027-01-04",
             "end_week": "17",
             "felo_tier": "silver",
@@ -4470,7 +4468,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1796629940",
+            "league_update_timestamp": "1796716229",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 13,
             "max_teams": "10",
@@ -24465,7 +24463,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "110.00990867615ms",
+        "time": "99.076986312866ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
