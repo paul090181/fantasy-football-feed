@@ -4,7 +4,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "540.48705101013ms",
+        "time": "494.70901489258ms",
         "users": {
           "0": {
             "user": [
@@ -1377,7 +1377,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "414.66212272644ms",
+        "time": "264.5959854126ms",
         "users": {
           "0": {
             "user": [
@@ -2211,7 +2211,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "790",
+                                        "felo_score": "781",
                                         "felo_tier": "gold",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -3776,7 +3776,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T14:18:49.617040Z",
+  "generated_at": "2026-12-16T07:06:36.609039Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -3823,7 +3823,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "49.551963806152ms",
+        "time": "39.306879043579ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429"
       }
@@ -3903,7 +3903,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "563",
+                      "felo_score": "560",
                       "felo_tier": "bronze",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -4263,9 +4263,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797264676
                           }
@@ -4506,9 +4504,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797315071
                           }
@@ -4624,9 +4620,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797261523
                           }
@@ -4732,9 +4726,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797299493
                           }
@@ -5943,7 +5935,7 @@
               }
             }
           ],
-          "time": "102.12993621826ms",
+          "time": "108.09397697449ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.1/roster"
         }
@@ -6020,7 +6012,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "581",
+                      "felo_score": "576",
                       "felo_tier": "bronze",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -6257,9 +6249,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797281359
                           }
@@ -6744,9 +6734,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796622690
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797346880
                           }
                         ],
                         {
@@ -6866,9 +6858,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796698906
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797393662
                           }
                         ],
                         {
@@ -6972,9 +6966,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797271049
                           }
@@ -8009,9 +8001,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797269293
                           }
@@ -8259,7 +8249,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1797315221
+                            "player_notes_last_timestamp": 1797346489
                           }
                         ],
                         {
@@ -8288,7 +8278,7 @@
               }
             }
           ],
-          "time": "77.942848205566ms",
+          "time": "95.484018325806ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.10/roster"
         }
@@ -8365,7 +8355,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "718",
+                      "felo_score": "728",
                       "felo_tier": "gold",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -8754,6 +8744,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/34659"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Ankle"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.34659"
                           },
                           {
@@ -8833,9 +8830,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797221848
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797387153
                           }
                         ],
                         {
@@ -9223,9 +9222,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796920448
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797372508
                           }
                         ],
                         {
@@ -9754,9 +9755,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797312461
                           }
@@ -10638,7 +10637,7 @@
               }
             }
           ],
-          "time": "105.544090271ms",
+          "time": "90.415000915527ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.2/roster"
         }
@@ -10715,8 +10714,8 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "601",
-                      "felo_tier": "silver",
+                      "felo_score": "592",
+                      "felo_tier": "bronze",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
                       "manager_id": "3",
@@ -11880,9 +11879,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797276410
                           }
@@ -12618,9 +12615,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797198113
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797344482
                           }
                         ],
                         {
@@ -12751,7 +12750,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1797289071
+                            "player_notes_last_timestamp": 1797371784
                           }
                         ],
                         {
@@ -12780,7 +12779,7 @@
               }
             }
           ],
-          "time": "91.038227081299ms",
+          "time": "90.831995010376ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.3/roster"
         }
@@ -12859,7 +12858,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "858",
+                      "felo_score": "868",
                       "felo_tier": "platinum",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
@@ -13337,9 +13336,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797282366
                           }
@@ -13706,9 +13703,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797019737
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797365067
                           }
                         ],
                         {
@@ -13832,9 +13831,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797258232
                           }
@@ -13940,9 +13937,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797299160
                           }
@@ -14641,9 +14636,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797283507
                           }
@@ -15163,7 +15156,7 @@
               }
             }
           ],
-          "time": "90.000867843628ms",
+          "time": "87.982892990112ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.4/roster"
         }
@@ -15240,7 +15233,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "546",
+                      "felo_score": "549",
                       "felo_tier": "bronze",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
@@ -16039,9 +16032,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797271618
                           }
@@ -16288,13 +16279,6 @@
                             "url": "https://sports.yahoo.com/nfl/players/32705"
                           },
                           {
-                            "status": "Q",
-                            "status_full": "Questionable"
-                          },
-                          {
-                            "injury_note": "Knee"
-                          },
-                          {
                             "editorial_player_key": "nfl.p.32705"
                           },
                           {
@@ -16371,9 +16355,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797180270
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797382849
                           }
                         ],
                         {
@@ -16500,9 +16486,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797264938
                           }
@@ -16879,7 +16863,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1797288518
+                            "player_notes_last_timestamp": 1797371549
                           }
                         ],
                         {
@@ -17280,7 +17264,7 @@
               }
             }
           ],
-          "time": "81.804990768433ms",
+          "time": "95.031976699829ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.5/roster"
         }
@@ -17357,7 +17341,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "733",
+                      "felo_score": "748",
                       "felo_tier": "gold",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -17934,9 +17918,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1796695943
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797381381
                           }
                         ],
                         {
@@ -19071,9 +19057,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797314935
                           }
@@ -19345,7 +19329,7 @@
               }
             }
           ],
-          "time": "84.913969039917ms",
+          "time": "117.04993247986ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.6/roster"
         }
@@ -19424,7 +19408,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "591",
+                      "felo_score": "595",
                       "felo_tier": "bronze",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -19444,48 +19428,41 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.33389"
+                            "player_key": "470.p.30973"
                           },
                           {
-                            "player_id": "33389"
+                            "player_id": "30973"
                           },
                           {
                             "name": {
-                              "ascii_first": "Trevor",
-                              "ascii_last": "Lawrence",
-                              "first": "Trevor",
-                              "full": "Trevor Lawrence",
-                              "last": "Lawrence"
+                              "ascii_first": "Sam",
+                              "ascii_last": "Darnold",
+                              "first": "Sam",
+                              "full": "Sam Darnold",
+                              "last": "Darnold"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/33389"
+                            "url": "https://sports.yahoo.com/nfl/players/30973"
                           },
                           {
-                            "status": "Q",
-                            "status_full": "Questionable"
+                            "editorial_player_key": "nfl.p.30973"
                           },
                           {
-                            "injury_note": "Concussion"
+                            "editorial_team_key": "nfl.t.26"
                           },
                           {
-                            "editorial_player_key": "nfl.p.33389"
+                            "editorial_team_full_name": "Seattle Seahawks"
                           },
                           {
-                            "editorial_team_key": "nfl.t.30"
+                            "editorial_team_abbr": "Sea"
                           },
                           {
-                            "editorial_team_full_name": "Jacksonville Jaguars"
-                          },
-                          {
-                            "editorial_team_abbr": "Jax"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/jacksonville/"
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/seattle/"
                           },
                           {
                             "bye_weeks": {
-                              "week": "7"
+                              "week": "11"
                             }
                           },
                           {
@@ -19496,7 +19473,7 @@
                             }
                           },
                           {
-                            "uniform_number": "16"
+                            "uniform_number": "14"
                           },
                           {
                             "display_position": "QB"
@@ -19504,9 +19481,9 @@
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/pdL0oUN6aHME_5HpUxmz_A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/33389.1.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/Xxwcn7cYj3bfeX4Ml8GgUg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072026/30973.1.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/pdL0oUN6aHME_5HpUxmz_A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/33389.1.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/Xxwcn7cYj3bfeX4Ml8GgUg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072026/30973.1.png"
                           },
                           {
                             "is_undroppable": "0"
@@ -19542,11 +19519,9 @@
                           {
                             "has_player_notes": 1
                           },
+                          [],
                           {
-                            "has_recent_player_notes": 1
-                          },
-                          {
-                            "player_notes_last_timestamp": 1797343075
+                            "player_notes_last_timestamp": 1797211823
                           }
                         ],
                         {
@@ -19663,9 +19638,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797202184
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797390867
                           }
                         ],
                         {
@@ -19688,41 +19665,48 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.30973"
+                            "player_key": "470.p.41969"
                           },
                           {
-                            "player_id": "30973"
+                            "player_id": "41969"
                           },
                           {
                             "name": {
-                              "ascii_first": "Sam",
-                              "ascii_last": "Darnold",
-                              "first": "Sam",
-                              "full": "Sam Darnold",
-                              "last": "Darnold"
+                              "ascii_first": "Ollie",
+                              "ascii_last": "Gordon II",
+                              "first": "Ollie",
+                              "full": "Ollie Gordon II",
+                              "last": "Gordon II"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/30973"
+                            "url": "https://sports.yahoo.com/nfl/players/41969"
                           },
                           {
-                            "editorial_player_key": "nfl.p.30973"
+                            "status": "D",
+                            "status_full": "Doubtful"
                           },
                           {
-                            "editorial_team_key": "nfl.t.26"
+                            "injury_note": "Ankle"
                           },
                           {
-                            "editorial_team_full_name": "Seattle Seahawks"
+                            "editorial_player_key": "nfl.p.41969"
                           },
                           {
-                            "editorial_team_abbr": "Sea"
+                            "editorial_team_key": "nfl.t.15"
                           },
                           {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/seattle/"
+                            "editorial_team_full_name": "Miami Dolphins"
+                          },
+                          {
+                            "editorial_team_abbr": "Mia"
+                          },
+                          {
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/miami/"
                           },
                           {
                             "bye_weeks": {
-                              "week": "11"
+                              "week": "6"
                             }
                           },
                           {
@@ -19733,123 +19717,7 @@
                             }
                           },
                           {
-                            "uniform_number": "14"
-                          },
-                          {
-                            "display_position": "QB"
-                          },
-                          {
-                            "headshot": {
-                              "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/Xxwcn7cYj3bfeX4Ml8GgUg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072026/30973.1.png"
-                            },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/Xxwcn7cYj3bfeX4Ml8GgUg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08072026/30973.1.png"
-                          },
-                          {
-                            "is_undroppable": "0"
-                          },
-                          {
-                            "position_type": "O"
-                          },
-                          {
-                            "primary_position": "QB"
-                          },
-                          {
-                            "eligible_positions": [
-                              {
-                                "position": "QB"
-                              }
-                            ]
-                          },
-                          {
-                            "eligible_positions_to_add": [
-                              {
-                                "position": "WR"
-                              },
-                              {
-                                "position": "RB"
-                              },
-                              {
-                                "position": "TE"
-                              }
-                            ]
-                          },
-                          [],
-                          [],
-                          {
-                            "has_player_notes": 1
-                          },
-                          [],
-                          {
-                            "player_notes_last_timestamp": 1797211823
-                          }
-                        ],
-                        {
-                          "selected_position": [
-                            {
-                              "coverage_type": "week",
-                              "week": "15"
-                            },
-                            {
-                              "position": "BN"
-                            },
-                            {
-                              "is_flex": 0
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    "11": {
-                      "player": [
-                        [
-                          {
-                            "player_key": "470.p.41922"
-                          },
-                          {
-                            "player_id": "41922"
-                          },
-                          {
-                            "name": {
-                              "ascii_first": "Cam",
-                              "ascii_last": "Skattebo",
-                              "first": "Cam",
-                              "full": "Cam Skattebo",
-                              "last": "Skattebo"
-                            }
-                          },
-                          {
-                            "url": "https://sports.yahoo.com/nfl/players/41922"
-                          },
-                          {
-                            "editorial_player_key": "nfl.p.41922"
-                          },
-                          {
-                            "editorial_team_key": "nfl.t.19"
-                          },
-                          {
-                            "editorial_team_full_name": "New York Giants"
-                          },
-                          {
-                            "editorial_team_abbr": "NYG"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/ny-giants/"
-                          },
-                          {
-                            "bye_weeks": {
-                              "week": "8"
-                            }
-                          },
-                          {
-                            "is_keeper": {
-                              "cost": false,
-                              "kept": false,
-                              "status": false
-                            }
-                          },
-                          {
-                            "uniform_number": "44"
+                            "uniform_number": "0"
                           },
                           {
                             "display_position": "RB"
@@ -19857,9 +19725,9 @@
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/5C0WxNfiXvtIcIHk86i4EA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41922.1.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/eDlltI2Ax54R1N2.iy6UoQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08272025/41969.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/5C0WxNfiXvtIcIHk86i4EA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41922.1.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/eDlltI2Ax54R1N2.iy6UoQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08272025/41969.png"
                           },
                           {
                             "is_undroppable": "0"
@@ -19900,7 +19768,129 @@
                           },
                           [],
                           {
-                            "player_notes_last_timestamp": 1797212858
+                            "player_notes_last_timestamp": 1797179959
+                          }
+                        ],
+                        {
+                          "selected_position": [
+                            {
+                              "coverage_type": "week",
+                              "week": "15"
+                            },
+                            {
+                              "position": "BN"
+                            },
+                            {
+                              "is_flex": 0
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "11": {
+                      "player": [
+                        [
+                          {
+                            "player_key": "470.p.42642"
+                          },
+                          {
+                            "player_id": "42642"
+                          },
+                          {
+                            "name": {
+                              "ascii_first": "Makai",
+                              "ascii_last": "Lemon",
+                              "first": "Makai",
+                              "full": "Makai Lemon",
+                              "last": "Lemon"
+                            }
+                          },
+                          {
+                            "url": "https://sports.yahoo.com/nfl/players/42642"
+                          },
+                          {
+                            "editorial_player_key": "nfl.p.42642"
+                          },
+                          {
+                            "editorial_team_key": "nfl.t.21"
+                          },
+                          {
+                            "editorial_team_full_name": "Philadelphia Eagles"
+                          },
+                          {
+                            "editorial_team_abbr": "Phi"
+                          },
+                          {
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/philadelphia/"
+                          },
+                          {
+                            "bye_weeks": {
+                              "week": "10"
+                            }
+                          },
+                          {
+                            "is_keeper": {
+                              "cost": false,
+                              "kept": false,
+                              "status": false
+                            }
+                          },
+                          {
+                            "uniform_number": "9"
+                          },
+                          {
+                            "display_position": "WR"
+                          },
+                          {
+                            "headshot": {
+                              "size": "small",
+                              "url": "https://s.yimg.com/iu/api/res/1.2/w8pWbu3pal5BSGT3tA4CzA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/42642.1.png"
+                            },
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/w8pWbu3pal5BSGT3tA4CzA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/42642.1.png"
+                          },
+                          {
+                            "is_undroppable": "0"
+                          },
+                          {
+                            "position_type": "O"
+                          },
+                          {
+                            "primary_position": "WR"
+                          },
+                          {
+                            "eligible_positions": [
+                              {
+                                "position": "WR"
+                              },
+                              {
+                                "position": "W/T"
+                              },
+                              {
+                                "position": "W/R/T"
+                              }
+                            ]
+                          },
+                          {
+                            "eligible_positions_to_add": [
+                              {
+                                "position": "QB"
+                              },
+                              {
+                                "position": "RB"
+                              },
+                              {
+                                "position": "TE"
+                              }
+                            ]
+                          },
+                          [],
+                          [],
+                          {
+                            "has_player_notes": 1
+                          },
+                          [],
+                          {
+                            "player_notes_last_timestamp": 1797205218
                           }
                         ],
                         {
@@ -20152,9 +20142,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797286756
                           }
@@ -20387,108 +20375,6 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.100005"
-                          },
-                          {
-                            "player_id": "100005"
-                          },
-                          {
-                            "name": {
-                              "ascii_first": "Browns",
-                              "ascii_last": "",
-                              "first": "Browns",
-                              "full": "Browns",
-                              "last": ""
-                            }
-                          },
-                          {
-                            "url": "https://sports.yahoo.com/nfl/teams/cleveland/"
-                          },
-                          {
-                            "editorial_player_key": "nfl.p.100005"
-                          },
-                          {
-                            "editorial_team_key": "nfl.t.5"
-                          },
-                          {
-                            "editorial_team_full_name": "Cleveland Browns"
-                          },
-                          {
-                            "editorial_team_abbr": "Cle"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/cleveland/"
-                          },
-                          {
-                            "bye_weeks": {
-                              "week": "11"
-                            }
-                          },
-                          {
-                            "is_keeper": {
-                              "cost": false,
-                              "kept": false,
-                              "status": false
-                            }
-                          },
-                          {
-                            "uniform_number": false
-                          },
-                          {
-                            "display_position": "DEF"
-                          },
-                          {
-                            "headshot": {
-                              "size": "small",
-                              "url": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cle.gif"
-                            },
-                            "image_url": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cle.gif"
-                          },
-                          {
-                            "is_undroppable": "0"
-                          },
-                          {
-                            "position_type": "DT"
-                          },
-                          {
-                            "primary_position": "DEF"
-                          },
-                          {
-                            "eligible_positions": [
-                              {
-                                "position": "DEF"
-                              }
-                            ]
-                          },
-                          {
-                            "eligible_positions_to_add": []
-                          },
-                          [],
-                          [],
-                          [],
-                          [],
-                          []
-                        ],
-                        {
-                          "selected_position": [
-                            {
-                              "coverage_type": "week",
-                              "week": "15"
-                            },
-                            {
-                              "position": "DEF"
-                            },
-                            {
-                              "is_flex": 0
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    "17": {
-                      "player": [
-                        [
-                          {
                             "player_key": "470.p.100026"
                           },
                           {
@@ -20545,6 +20431,108 @@
                               "url": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/sea.gif"
                             },
                             "image_url": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/sea.gif"
+                          },
+                          {
+                            "is_undroppable": "0"
+                          },
+                          {
+                            "position_type": "DT"
+                          },
+                          {
+                            "primary_position": "DEF"
+                          },
+                          {
+                            "eligible_positions": [
+                              {
+                                "position": "DEF"
+                              }
+                            ]
+                          },
+                          {
+                            "eligible_positions_to_add": []
+                          },
+                          [],
+                          [],
+                          [],
+                          [],
+                          []
+                        ],
+                        {
+                          "selected_position": [
+                            {
+                              "coverage_type": "week",
+                              "week": "15"
+                            },
+                            {
+                              "position": "DEF"
+                            },
+                            {
+                              "is_flex": 0
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "17": {
+                      "player": [
+                        [
+                          {
+                            "player_key": "470.p.100005"
+                          },
+                          {
+                            "player_id": "100005"
+                          },
+                          {
+                            "name": {
+                              "ascii_first": "Browns",
+                              "ascii_last": "",
+                              "first": "Browns",
+                              "full": "Browns",
+                              "last": ""
+                            }
+                          },
+                          {
+                            "url": "https://sports.yahoo.com/nfl/teams/cleveland/"
+                          },
+                          {
+                            "editorial_player_key": "nfl.p.100005"
+                          },
+                          {
+                            "editorial_team_key": "nfl.t.5"
+                          },
+                          {
+                            "editorial_team_full_name": "Cleveland Browns"
+                          },
+                          {
+                            "editorial_team_abbr": "Cle"
+                          },
+                          {
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/cleveland/"
+                          },
+                          {
+                            "bye_weeks": {
+                              "week": "11"
+                            }
+                          },
+                          {
+                            "is_keeper": {
+                              "cost": false,
+                              "kept": false,
+                              "status": false
+                            }
+                          },
+                          {
+                            "uniform_number": false
+                          },
+                          {
+                            "display_position": "DEF"
+                          },
+                          {
+                            "headshot": {
+                              "size": "small",
+                              "url": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cle.gif"
+                            },
+                            "image_url": "https://s.yimg.com/lq/i/us/sp/v/nfl/teams/1/50x50w/cle.gif"
                           },
                           {
                             "is_undroppable": "0"
@@ -21198,6 +21186,250 @@
                       "player": [
                         [
                           {
+                            "player_key": "470.p.41922"
+                          },
+                          {
+                            "player_id": "41922"
+                          },
+                          {
+                            "name": {
+                              "ascii_first": "Cam",
+                              "ascii_last": "Skattebo",
+                              "first": "Cam",
+                              "full": "Cam Skattebo",
+                              "last": "Skattebo"
+                            }
+                          },
+                          {
+                            "url": "https://sports.yahoo.com/nfl/players/41922"
+                          },
+                          {
+                            "editorial_player_key": "nfl.p.41922"
+                          },
+                          {
+                            "editorial_team_key": "nfl.t.19"
+                          },
+                          {
+                            "editorial_team_full_name": "New York Giants"
+                          },
+                          {
+                            "editorial_team_abbr": "NYG"
+                          },
+                          {
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/ny-giants/"
+                          },
+                          {
+                            "bye_weeks": {
+                              "week": "8"
+                            }
+                          },
+                          {
+                            "is_keeper": {
+                              "cost": false,
+                              "kept": false,
+                              "status": false
+                            }
+                          },
+                          {
+                            "uniform_number": "44"
+                          },
+                          {
+                            "display_position": "RB"
+                          },
+                          {
+                            "headshot": {
+                              "size": "small",
+                              "url": "https://s.yimg.com/iu/api/res/1.2/5C0WxNfiXvtIcIHk86i4EA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41922.1.png"
+                            },
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/5C0WxNfiXvtIcIHk86i4EA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08202026/41922.1.png"
+                          },
+                          {
+                            "is_undroppable": "0"
+                          },
+                          {
+                            "position_type": "O"
+                          },
+                          {
+                            "primary_position": "RB"
+                          },
+                          {
+                            "eligible_positions": [
+                              {
+                                "position": "RB"
+                              },
+                              {
+                                "position": "W/R/T"
+                              }
+                            ]
+                          },
+                          {
+                            "eligible_positions_to_add": [
+                              {
+                                "position": "QB"
+                              },
+                              {
+                                "position": "WR"
+                              },
+                              {
+                                "position": "TE"
+                              }
+                            ]
+                          },
+                          [],
+                          [],
+                          {
+                            "has_player_notes": 1
+                          },
+                          [],
+                          {
+                            "player_notes_last_timestamp": 1797212858
+                          }
+                        ],
+                        {
+                          "selected_position": [
+                            {
+                              "coverage_type": "week",
+                              "week": "15"
+                            },
+                            {
+                              "position": "W/R/T"
+                            },
+                            {
+                              "is_flex": 1
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "8": {
+                      "player": [
+                        [
+                          {
+                            "player_key": "470.p.33389"
+                          },
+                          {
+                            "player_id": "33389"
+                          },
+                          {
+                            "name": {
+                              "ascii_first": "Trevor",
+                              "ascii_last": "Lawrence",
+                              "first": "Trevor",
+                              "full": "Trevor Lawrence",
+                              "last": "Lawrence"
+                            }
+                          },
+                          {
+                            "url": "https://sports.yahoo.com/nfl/players/33389"
+                          },
+                          {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Concussion"
+                          },
+                          {
+                            "editorial_player_key": "nfl.p.33389"
+                          },
+                          {
+                            "editorial_team_key": "nfl.t.30"
+                          },
+                          {
+                            "editorial_team_full_name": "Jacksonville Jaguars"
+                          },
+                          {
+                            "editorial_team_abbr": "Jax"
+                          },
+                          {
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/jacksonville/"
+                          },
+                          {
+                            "bye_weeks": {
+                              "week": "7"
+                            }
+                          },
+                          {
+                            "is_keeper": {
+                              "cost": false,
+                              "kept": false,
+                              "status": false
+                            }
+                          },
+                          {
+                            "uniform_number": "16"
+                          },
+                          {
+                            "display_position": "QB"
+                          },
+                          {
+                            "headshot": {
+                              "size": "small",
+                              "url": "https://s.yimg.com/iu/api/res/1.2/pdL0oUN6aHME_5HpUxmz_A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/33389.1.png"
+                            },
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/pdL0oUN6aHME_5HpUxmz_A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08182026/33389.1.png"
+                          },
+                          {
+                            "is_undroppable": "0"
+                          },
+                          {
+                            "position_type": "O"
+                          },
+                          {
+                            "primary_position": "QB"
+                          },
+                          {
+                            "eligible_positions": [
+                              {
+                                "position": "QB"
+                              }
+                            ]
+                          },
+                          {
+                            "eligible_positions_to_add": [
+                              {
+                                "position": "WR"
+                              },
+                              {
+                                "position": "RB"
+                              },
+                              {
+                                "position": "TE"
+                              }
+                            ]
+                          },
+                          [],
+                          [],
+                          {
+                            "has_player_notes": 1
+                          },
+                          {
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797343075
+                          }
+                        ],
+                        {
+                          "selected_position": [
+                            {
+                              "coverage_type": "week",
+                              "week": "15"
+                            },
+                            {
+                              "position": "BN"
+                            },
+                            {
+                              "is_flex": 0
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "9": {
+                      "player": [
+                        [
+                          {
                             "player_key": "470.p.41019"
                           },
                           {
@@ -21292,259 +21524,9 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797266134
-                          }
-                        ],
-                        {
-                          "selected_position": [
-                            {
-                              "coverage_type": "week",
-                              "week": "15"
-                            },
-                            {
-                              "position": "W/R/T"
-                            },
-                            {
-                              "is_flex": 1
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    "8": {
-                      "player": [
-                        [
-                          {
-                            "player_key": "470.p.41969"
-                          },
-                          {
-                            "player_id": "41969"
-                          },
-                          {
-                            "name": {
-                              "ascii_first": "Ollie",
-                              "ascii_last": "Gordon II",
-                              "first": "Ollie",
-                              "full": "Ollie Gordon II",
-                              "last": "Gordon II"
-                            }
-                          },
-                          {
-                            "url": "https://sports.yahoo.com/nfl/players/41969"
-                          },
-                          {
-                            "status": "D",
-                            "status_full": "Doubtful"
-                          },
-                          {
-                            "injury_note": "Ankle"
-                          },
-                          {
-                            "editorial_player_key": "nfl.p.41969"
-                          },
-                          {
-                            "editorial_team_key": "nfl.t.15"
-                          },
-                          {
-                            "editorial_team_full_name": "Miami Dolphins"
-                          },
-                          {
-                            "editorial_team_abbr": "Mia"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/miami/"
-                          },
-                          {
-                            "bye_weeks": {
-                              "week": "6"
-                            }
-                          },
-                          {
-                            "is_keeper": {
-                              "cost": false,
-                              "kept": false,
-                              "status": false
-                            }
-                          },
-                          {
-                            "uniform_number": "0"
-                          },
-                          {
-                            "display_position": "RB"
-                          },
-                          {
-                            "headshot": {
-                              "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/eDlltI2Ax54R1N2.iy6UoQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08272025/41969.png"
-                            },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/eDlltI2Ax54R1N2.iy6UoQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08272025/41969.png"
-                          },
-                          {
-                            "is_undroppable": "0"
-                          },
-                          {
-                            "position_type": "O"
-                          },
-                          {
-                            "primary_position": "RB"
-                          },
-                          {
-                            "eligible_positions": [
-                              {
-                                "position": "RB"
-                              },
-                              {
-                                "position": "W/R/T"
-                              }
-                            ]
-                          },
-                          {
-                            "eligible_positions_to_add": [
-                              {
-                                "position": "QB"
-                              },
-                              {
-                                "position": "WR"
-                              },
-                              {
-                                "position": "TE"
-                              }
-                            ]
-                          },
-                          [],
-                          [],
-                          {
-                            "has_player_notes": 1
-                          },
-                          [],
-                          {
-                            "player_notes_last_timestamp": 1797179959
-                          }
-                        ],
-                        {
-                          "selected_position": [
-                            {
-                              "coverage_type": "week",
-                              "week": "15"
-                            },
-                            {
-                              "position": "BN"
-                            },
-                            {
-                              "is_flex": 0
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    "9": {
-                      "player": [
-                        [
-                          {
-                            "player_key": "470.p.42642"
-                          },
-                          {
-                            "player_id": "42642"
-                          },
-                          {
-                            "name": {
-                              "ascii_first": "Makai",
-                              "ascii_last": "Lemon",
-                              "first": "Makai",
-                              "full": "Makai Lemon",
-                              "last": "Lemon"
-                            }
-                          },
-                          {
-                            "url": "https://sports.yahoo.com/nfl/players/42642"
-                          },
-                          {
-                            "editorial_player_key": "nfl.p.42642"
-                          },
-                          {
-                            "editorial_team_key": "nfl.t.21"
-                          },
-                          {
-                            "editorial_team_full_name": "Philadelphia Eagles"
-                          },
-                          {
-                            "editorial_team_abbr": "Phi"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/philadelphia/"
-                          },
-                          {
-                            "bye_weeks": {
-                              "week": "10"
-                            }
-                          },
-                          {
-                            "is_keeper": {
-                              "cost": false,
-                              "kept": false,
-                              "status": false
-                            }
-                          },
-                          {
-                            "uniform_number": "9"
-                          },
-                          {
-                            "display_position": "WR"
-                          },
-                          {
-                            "headshot": {
-                              "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/w8pWbu3pal5BSGT3tA4CzA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/42642.1.png"
-                            },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/w8pWbu3pal5BSGT3tA4CzA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/42642.1.png"
-                          },
-                          {
-                            "is_undroppable": "0"
-                          },
-                          {
-                            "position_type": "O"
-                          },
-                          {
-                            "primary_position": "WR"
-                          },
-                          {
-                            "eligible_positions": [
-                              {
-                                "position": "WR"
-                              },
-                              {
-                                "position": "W/T"
-                              },
-                              {
-                                "position": "W/R/T"
-                              }
-                            ]
-                          },
-                          {
-                            "eligible_positions_to_add": [
-                              {
-                                "position": "QB"
-                              },
-                              {
-                                "position": "RB"
-                              },
-                              {
-                                "position": "TE"
-                              }
-                            ]
-                          },
-                          [],
-                          [],
-                          {
-                            "has_player_notes": 1
-                          },
-                          [],
-                          {
-                            "player_notes_last_timestamp": 1797205218
                           }
                         ],
                         {
@@ -21573,7 +21555,7 @@
               }
             }
           ],
-          "time": "87.97812461853ms",
+          "time": "87.747097015381ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.7/roster"
         }
@@ -21654,7 +21636,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "790",
+                      "felo_score": "781",
                       "felo_tier": "gold",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -22386,9 +22368,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797314530
                           }
@@ -22520,9 +22500,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797278075
                           }
@@ -22631,9 +22609,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797271946
                           }
@@ -23587,9 +23563,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797309192
                           }
@@ -23870,7 +23844,7 @@
               }
             }
           ],
-          "time": "120.92113494873ms",
+          "time": "99.400043487549ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
         }
@@ -23949,7 +23923,7 @@
                 "managers": [
                   {
                     "manager": {
-                      "felo_score": "585",
+                      "felo_score": "582",
                       "felo_tier": "bronze",
                       "guid": "--hidden--",
                       "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -24301,9 +24275,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797267068
                           }
@@ -24425,9 +24397,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797026918
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1797355634
                           }
                         ],
                         {
@@ -24547,9 +24521,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797272434
                           }
@@ -24675,9 +24647,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797278037
                           }
@@ -24783,9 +24753,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1797298777
                           }
@@ -25987,7 +25955,7 @@
               }
             }
           ],
-          "time": "82.359075546265ms",
+          "time": "77.567100524902ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.9/roster"
         }
@@ -26069,7 +26037,7 @@
               "managers": [
                 {
                   "manager": {
-                    "felo_score": "790",
+                    "felo_score": "781",
                     "felo_tier": "gold",
                     "guid": "--hidden--",
                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -26161,7 +26129,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -26260,7 +26228,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "591",
+                                    "felo_score": "595",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -26395,7 +26363,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -26494,7 +26462,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "585",
+                                    "felo_score": "582",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -26629,7 +26597,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -26728,7 +26696,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "585",
+                                    "felo_score": "582",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -26863,7 +26831,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -26962,7 +26930,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "563",
+                                    "felo_score": "560",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -27098,7 +27066,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -27195,7 +27163,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "581",
+                                    "felo_score": "576",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -27330,7 +27298,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -27427,7 +27395,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "733",
+                                    "felo_score": "748",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -27562,7 +27530,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -27661,7 +27629,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "563",
+                                    "felo_score": "560",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -27797,7 +27765,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -27894,7 +27862,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "581",
+                                    "felo_score": "576",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -28029,7 +27997,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -28126,7 +28094,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "733",
+                                    "felo_score": "748",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -28261,7 +28229,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -28358,7 +28326,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "546",
+                                    "felo_score": "549",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
@@ -28493,7 +28461,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -28592,7 +28560,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "858",
+                                    "felo_score": "868",
                                     "felo_tier": "platinum",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
@@ -28727,7 +28695,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -28824,7 +28792,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "718",
+                                    "felo_score": "728",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -28959,7 +28927,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -29056,8 +29024,8 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "601",
-                                    "felo_tier": "silver",
+                                    "felo_score": "592",
+                                    "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
                                     "manager_id": "3",
@@ -29191,7 +29159,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "790",
+                                    "felo_score": "781",
                                     "felo_tier": "gold",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -29290,7 +29258,7 @@
                               "managers": [
                                 {
                                   "manager": {
-                                    "felo_score": "591",
+                                    "felo_score": "595",
                                     "felo_tier": "bronze",
                                     "guid": "--hidden--",
                                     "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -29352,7 +29320,7 @@
             }
           }
         ],
-        "time": "566.82014465332ms",
+        "time": "466.28904342651ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/matchups"
       }
@@ -29433,7 +29401,7 @@
               "managers": [
                 {
                   "manager": {
-                    "felo_score": "790",
+                    "felo_score": "781",
                     "felo_tier": "gold",
                     "guid": "--hidden--",
                     "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -30165,9 +30133,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1797314530
                         }
@@ -30299,9 +30265,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1797278075
                         }
@@ -30410,9 +30374,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1797271946
                         }
@@ -31366,9 +31328,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1797309192
                         }
@@ -31649,7 +31609,7 @@
             }
           }
         ],
-        "time": "120.92113494873ms",
+        "time": "99.400043487549ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -31774,7 +31734,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "563",
+                                        "felo_score": "560",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -31795,10 +31755,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "186.65",
+                                  "total": "188.10",
                                   "week": "15"
                                 },
-                                "win_probability": 0.29000000000000004
+                                "win_probability": 0.28
                               }
                             ]
                           },
@@ -31873,7 +31833,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "591",
+                                        "felo_score": "595",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -31893,10 +31853,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "232.72",
+                                  "total": "234.86",
                                   "week": "15"
                                 },
-                                "win_probability": 0.71
+                                "win_probability": 0.72
                               }
                             ]
                           },
@@ -31988,7 +31948,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "858",
+                                        "felo_score": "868",
                                         "felo_tier": "platinum",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
@@ -32008,10 +31968,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "221.20",
+                                  "total": "222.30",
                                   "week": "15"
                                 },
-                                "win_probability": 0.45999999999999996
+                                "win_probability": 0.47
                               }
                             ]
                           },
@@ -32086,7 +32046,7 @@
                                   "managers": [
                                     {
                                       "manager": {
-                                        "felo_score": "585",
+                                        "felo_score": "582",
                                         "felo_tier": "bronze",
                                         "guid": "--hidden--",
                                         "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -32106,10 +32066,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "229.83",
+                                  "total": "228.97",
                                   "week": "15"
                                 },
-                                "win_probability": 0.54
+                                "win_probability": 0.53
                               }
                             ]
                           },
@@ -32134,7 +32094,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "108.75105857849ms",
+        "time": "81.501007080078ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -34111,7 +34071,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "42.374849319458ms",
+        "time": "39.438962936401ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/settings"
       }
@@ -34230,7 +34190,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "733",
+                                "felo_score": "748",
                                 "felo_tier": "gold",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -34342,7 +34302,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "790",
+                                "felo_score": "781",
                                 "felo_tier": "gold",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -34453,7 +34413,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "858",
+                                "felo_score": "868",
                                 "felo_tier": "platinum",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
@@ -34563,7 +34523,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "591",
+                                "felo_score": "595",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -34673,7 +34633,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "563",
+                                "felo_score": "560",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -34784,7 +34744,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "585",
+                                "felo_score": "582",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -34892,8 +34852,8 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "601",
-                                "felo_tier": "silver",
+                                "felo_score": "592",
+                                "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
                                 "manager_id": "3",
@@ -35000,7 +34960,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "581",
+                                "felo_score": "576",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -35108,7 +35068,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "718",
+                                "felo_score": "728",
                                 "felo_tier": "gold",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -35216,7 +35176,7 @@
                           "managers": [
                             {
                               "manager": {
-                                "felo_score": "546",
+                                "felo_score": "549",
                                 "felo_tier": "bronze",
                                 "guid": "--hidden--",
                                 "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
@@ -35262,7 +35222,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "95.853090286255ms",
+        "time": "83.164930343628ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -35381,7 +35341,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "563",
+                            "felo_score": "560",
                             "felo_tier": "bronze",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -35465,7 +35425,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "718",
+                            "felo_score": "728",
                             "felo_tier": "gold",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -35548,8 +35508,8 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "601",
-                            "felo_tier": "silver",
+                            "felo_score": "592",
+                            "felo_tier": "bronze",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
                             "manager_id": "3",
@@ -35633,7 +35593,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "858",
+                            "felo_score": "868",
                             "felo_tier": "platinum",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/4738/39045925476_e42bcf_64sq.jpg",
@@ -35716,7 +35676,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "546",
+                            "felo_score": "549",
                             "felo_tier": "bronze",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/27d859b0-4554-4621-8d77-920ca7b1098bv4_64sq.jpg",
@@ -35799,7 +35759,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "733",
+                            "felo_score": "748",
                             "felo_tier": "gold",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -35884,7 +35844,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "591",
+                            "felo_score": "595",
                             "felo_tier": "bronze",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -35971,7 +35931,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "790",
+                            "felo_score": "781",
                             "felo_tier": "gold",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/4534/26590152399_4e0b96_64sq.jpg",
@@ -36057,7 +36017,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "585",
+                            "felo_score": "582",
                             "felo_tier": "bronze",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -36140,7 +36100,7 @@
                       "managers": [
                         {
                           "manager": {
-                            "felo_score": "581",
+                            "felo_score": "576",
                             "felo_tier": "bronze",
                             "guid": "--hidden--",
                             "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
@@ -36159,7 +36119,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "78.365087509155ms",
+        "time": "75.392961502075ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/teams"
       }
@@ -57830,7 +57790,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "97.208023071289ms",
+        "time": "98.135948181152ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
