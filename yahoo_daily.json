@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:37:24.428597Z",
+  "generated_at": "2026-12-18T09:57:40.491791Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -552,13 +552,9 @@
                         },
                         [],
                         [],
-                        {
-                          "has_player_notes": 1
-                        },
                         [],
-                        {
-                          "player_notes_last_timestamp": 1796706366
-                        }
+                        [],
+                        []
                       ],
                       {
                         "selected_position": [
@@ -2291,7 +2287,7 @@
             }
           }
         ],
-        "time": "78.895092010498ms",
+        "time": "78.386068344116ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -2319,7 +2315,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1797492921",
+            "league_update_timestamp": "1797579474",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 15,
             "max_teams": "10",
@@ -2437,7 +2433,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "197.11",
+                                  "total": "197.19",
                                   "week": "15"
                                 },
                                 "win_probability": 0.37
@@ -2535,7 +2531,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "223.92",
+                                  "total": "224.00",
                                   "week": "15"
                                 },
                                 "win_probability": 0.63
@@ -2645,15 +2641,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "16.00",
+                                  "total": "23.00",
                                   "week": "15"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "242.26",
+                                  "total": "242.09",
                                   "week": "15"
                                 },
-                                "win_probability": 0.58
+                                "win_probability": 0.59
                               }
                             ]
                           },
@@ -2748,10 +2744,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "228.23",
+                                  "total": "228.16",
                                   "week": "15"
                                 },
-                                "win_probability": 0.42000000000000004
+                                "win_probability": 0.41000000000000003
                               }
                             ]
                           },
@@ -2776,7 +2772,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "92.898845672607ms",
+        "time": "82.860946655273ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -2804,7 +2800,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1797492921",
+            "league_update_timestamp": "1797579474",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 15,
             "max_teams": "10",
@@ -3927,7 +3923,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "98.819017410278ms",
+        "time": "86.663007736206ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -3955,7 +3951,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1797492921",
+            "league_update_timestamp": "1797579474",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 15,
             "max_teams": "10",
@@ -26654,7 +26650,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "121.45495414734ms",
+        "time": "98.568916320801ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
