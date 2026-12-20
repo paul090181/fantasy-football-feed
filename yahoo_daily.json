@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:36:08.991576Z",
+  "generated_at": "2026-12-20T01:18:59.379146Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -2276,7 +2276,7 @@
             }
           }
         ],
-        "time": "115.15402793884ms",
+        "time": "79.071998596191ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -2422,10 +2422,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "198.85",
+                                  "total": "198.40",
                                   "week": "15"
                                 },
-                                "win_probability": 0.38
+                                "win_probability": 0.39
                               }
                             ]
                           },
@@ -2515,15 +2515,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "0.00",
+                                  "total": "57.50",
                                   "week": "15"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "222.61",
+                                  "total": "222.50",
                                   "week": "15"
                                 },
-                                "win_probability": 0.62
+                                "win_probability": 0.61
                               }
                             ]
                           },
@@ -2630,15 +2630,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "23.00",
+                                  "total": "53.11",
                                   "week": "15"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "244.74",
+                                  "total": "244.61",
                                   "week": "15"
                                 },
-                                "win_probability": 0.61
+                                "win_probability": 0.59
                               }
                             ]
                           },
@@ -2733,10 +2733,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "226.50",
+                                  "total": "226.77",
                                   "week": "15"
                                 },
-                                "win_probability": 0.39
+                                "win_probability": 0.41000000000000003
                               }
                             ]
                           },
@@ -2761,7 +2761,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "84.764003753662ms",
+        "time": "89.565992355347ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -3912,7 +3912,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "92.026948928833ms",
+        "time": "94.50888633728ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -26831,7 +26831,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "106.78291320801ms",
+        "time": "101.30906105042ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
