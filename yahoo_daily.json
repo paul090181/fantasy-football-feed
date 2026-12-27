@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:01:17.992563Z",
+  "generated_at": "2026-12-27T23:08:55.090274Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -313,9 +313,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1797811261
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798408953
                         }
                       ],
                       {
@@ -452,7 +454,7 @@
                         ]
                       },
                       {
-                        "is_editable": 1
+                        "is_editable": 0
                       }
                     ]
                   },
@@ -838,7 +840,7 @@
                         ]
                       },
                       {
-                        "is_editable": 1
+                        "is_editable": 0
                       }
                     ]
                   },
@@ -1640,9 +1642,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1797814889
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798408201
                         }
                       ],
                       {
@@ -2009,9 +2013,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1797812423
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798410092
                         }
                       ],
                       {
@@ -2164,7 +2170,7 @@
                         ]
                       },
                       {
-                        "is_editable": 1
+                        "is_editable": 0
                       }
                     ]
                   },
@@ -2178,7 +2184,7 @@
             }
           }
         ],
-        "time": "81.851959228516ms",
+        "time": "90.534925460815ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -2319,15 +2325,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "123.40",
+                                  "total": "183.30",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "201.54",
+                                  "total": "201.80",
                                   "week": "16"
                                 },
-                                "win_probability": 0.66
+                                "win_probability": 0.79
                               }
                             ]
                           },
@@ -2420,15 +2426,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "93.61",
+                                  "total": "119.31",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "252.83",
+                                  "total": "253.01",
                                   "week": "16"
                                 },
-                                "win_probability": 0.33999999999999997
+                                "win_probability": 0.20999999999999996
                               }
                             ]
                           },
@@ -2533,7 +2539,7 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "145.20",
+                                  "total": "149.40",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
@@ -2629,12 +2635,12 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "17.10",
+                                  "total": "99.94",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "175.69",
+                                  "total": "175.75",
                                   "week": "16"
                                 },
                                 "win_probability": 0.28
@@ -2742,15 +2748,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "72.72",
+                                  "total": "90.52",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "227.13",
+                                  "total": "225.84",
                                   "week": "16"
                                 },
-                                "win_probability": 0.29000000000000004
+                                "win_probability": 0.16999999999999993
                               }
                             ]
                           },
@@ -2838,15 +2844,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "145.00",
+                                  "total": "183.97",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "180.25",
+                                  "total": "180.31",
                                   "week": "16"
                                 },
-                                "win_probability": 0.71
+                                "win_probability": 0.8300000000000001
                               }
                             ]
                           },
@@ -2953,15 +2959,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "96.06",
+                                  "total": "128.96",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "208.48",
+                                  "total": "208.56",
                                   "week": "16"
                                 },
-                                "win_probability": 0.12
+                                "win_probability": 0.020000000000000018
                               }
                             ]
                           },
@@ -3051,7 +3057,7 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "155.83",
+                                  "total": "220.33",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
@@ -3059,7 +3065,7 @@
                                   "total": "203.53",
                                   "week": "16"
                                 },
-                                "win_probability": 0.88
+                                "win_probability": 0.98
                               }
                             ]
                           },
@@ -3164,15 +3170,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "96.40",
+                                  "total": "128.70",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "223.86",
+                                  "total": "223.50",
                                   "week": "16"
                                 },
-                                "win_probability": 0.43999999999999995
+                                "win_probability": 0.09000000000000008
                               }
                             ]
                           },
@@ -3262,15 +3268,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "131.40",
+                                  "total": "176.75",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "230.11",
+                                  "total": "230.25",
                                   "week": "16"
                                 },
-                                "win_probability": 0.56
+                                "win_probability": 0.9099999999999999
                               }
                             ]
                           },
@@ -3295,7 +3301,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "156.50987625122ms",
+        "time": "139.08314704895ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -4446,7 +4452,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "95.069885253906ms",
+        "time": "91.119050979614ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -27916,7 +27922,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "117.37704277039ms",
+        "time": "100.13508796692ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
