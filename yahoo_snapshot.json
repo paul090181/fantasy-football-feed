@@ -4,7 +4,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "381.79516792297ms",
+        "time": "399.1539478302ms",
         "users": {
           "0": {
             "user": [
@@ -491,7 +491,7 @@
                                 "league_id": "677429",
                                 "league_key": "470.l.677429",
                                 "league_type": "private",
-                                "league_update_timestamp": "1798357422",
+                                "league_update_timestamp": "1798444041",
                                 "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
                                 "matchup_week": 16,
                                 "max_teams": "10",
@@ -1377,7 +1377,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "383.17608833313ms",
+        "time": "359.98892784119ms",
         "users": {
           "0": {
             "user": [
@@ -3776,7 +3776,7 @@
       }
     }
   },
-  "generated_at": "2026-12-28T03:07:43.038533Z",
+  "generated_at": "2026-12-28T12:11:57.717812Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -3803,7 +3803,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1798357422",
+            "league_update_timestamp": "1798444041",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 16,
             "max_teams": "10",
@@ -3823,7 +3823,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "44.946908950806ms",
+        "time": "36.31591796875ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429"
       }
@@ -4136,9 +4136,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797823089
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798435327
                           }
                         ],
                         {
@@ -4255,9 +4257,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798348580
                           }
@@ -4724,9 +4724,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797911979
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798436244
                           }
                         ],
                         {
@@ -5291,9 +5293,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797823815
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798434620
                           }
                         ],
                         {
@@ -5932,7 +5936,7 @@
               }
             }
           ],
-          "time": "83.019971847534ms",
+          "time": "75.347185134888ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.1/roster"
         }
@@ -6360,9 +6364,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798354556
                           }
@@ -6606,9 +6608,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798348071
                           }
@@ -6960,9 +6960,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797645008
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798427513
                           }
                         ],
                         {
@@ -8007,7 +8009,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798420883
+                            "player_notes_last_timestamp": 1798427438
                           }
                         ],
                         {
@@ -8251,9 +8253,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797830020
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798442300
                           }
                         ],
                         {
@@ -8282,7 +8286,7 @@
               }
             }
           ],
-          "time": "80.404996871948ms",
+          "time": "72.026968002319ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.10/roster"
         }
@@ -8715,9 +8719,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798346610
                           }
@@ -8961,9 +8963,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798066708
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798442520
                           }
                         ],
                         {
@@ -10124,9 +10128,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798354818
                           }
@@ -10653,7 +10655,7 @@
               }
             }
           ],
-          "time": "75.062990188599ms",
+          "time": "78.851938247681ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.2/roster"
         }
@@ -12268,9 +12270,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798349548
                           }
@@ -12788,7 +12788,7 @@
               }
             }
           ],
-          "time": "75.789928436279ms",
+          "time": "80.976963043213ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.3/roster"
         }
@@ -14683,6 +14683,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/32687"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Concussion"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.32687"
                           },
                           {
@@ -14762,9 +14769,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797823450
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798434683
                           }
                         ],
                         {
@@ -15152,7 +15161,7 @@
               }
             }
           ],
-          "time": "79.271078109741ms",
+          "time": "74.465036392212ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.4/roster"
         }
@@ -15936,9 +15945,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797904842
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798427953
                           }
                         ],
                         {
@@ -17276,7 +17287,7 @@
               }
             }
           ],
-          "time": "87.403059005737ms",
+          "time": "78.229904174805ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.5/roster"
         }
@@ -17587,7 +17598,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798420736
+                            "player_notes_last_timestamp": 1798427731
                           }
                         ],
                         {
@@ -17707,9 +17718,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798349784
                           }
@@ -17939,9 +17948,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797906360
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798435762
                           }
                         ],
                         {
@@ -18466,9 +18477,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798348334
                           }
@@ -18840,7 +18849,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798420971
+                            "player_notes_last_timestamp": 1798427518
                           }
                         ],
                         {
@@ -19200,9 +19209,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798345723
                           }
@@ -19324,9 +19331,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797829671
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798442136
                           }
                         ],
                         {
@@ -19355,7 +19364,7 @@
               }
             }
           ],
-          "time": "77.460050582886ms",
+          "time": "75.675010681152ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.6/roster"
         }
@@ -19913,9 +19922,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798141928
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798438306
                           }
                         ],
                         {
@@ -21315,9 +21326,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798355001
                           }
@@ -21593,7 +21602,7 @@
               }
             }
           ],
-          "time": "80.170154571533ms",
+          "time": "72.077035903931ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.7/roster"
         }
@@ -21786,9 +21795,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1797824160
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798438116
                           }
                         ],
                         {
@@ -22156,9 +22167,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798349100
                           }
@@ -22987,9 +22996,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798353327
                           }
@@ -23114,9 +23121,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798353966
                           }
@@ -23490,9 +23495,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798243628
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798441407
                           }
                         ],
                         {
@@ -23783,7 +23790,7 @@
               }
             }
           ],
-          "time": "90.581893920898ms",
+          "time": "90.095996856689ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
         }
@@ -25279,9 +25286,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798345304
                           }
@@ -25932,7 +25937,7 @@
               }
             }
           ],
-          "time": "78.113079071045ms",
+          "time": "86.377143859863ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.9/roster"
         }
@@ -27523,15 +27528,15 @@
                           {
                             "team_points": {
                               "coverage_type": "week",
-                              "total": "164.91",
+                              "total": "198.21",
                               "week": 16
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "253.40",
+                              "total": "253.37",
                               "week": 16
                             },
-                            "win_probability": 0.07000000000000006
+                            "win_probability": 0
                           }
                         ]
                       },
@@ -27622,15 +27627,15 @@
                           {
                             "team_points": {
                               "coverage_type": "week",
-                              "total": "232.23",
+                              "total": "252.53",
                               "week": 16
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "202.05",
+                              "total": "201.91",
                               "week": 16
                             },
-                            "win_probability": 0.9299999999999999
+                            "win_probability": 1
                           }
                         ]
                       },
@@ -29514,7 +29519,7 @@
             }
           }
         ],
-        "time": "488.34300041199ms",
+        "time": "646.96002006531ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/matchups"
       }
@@ -29707,9 +29712,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1797824160
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798438116
                         }
                       ],
                       {
@@ -30077,9 +30084,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1798349100
                         }
@@ -30908,9 +30913,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1798353327
                         }
@@ -31035,9 +31038,7 @@
                         {
                           "has_player_notes": 1
                         },
-                        {
-                          "has_recent_player_notes": 1
-                        },
+                        [],
                         {
                           "player_notes_last_timestamp": 1798353966
                         }
@@ -31411,9 +31412,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1798243628
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798441407
                         }
                       ],
                       {
@@ -31704,7 +31707,7 @@
             }
           }
         ],
-        "time": "90.581893920898ms",
+        "time": "90.095996856689ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -31732,7 +31735,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1798357422",
+            "league_update_timestamp": "1798444041",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 16,
             "max_teams": "10",
@@ -31845,15 +31848,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "232.23",
+                                  "total": "252.53",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "202.05",
+                                  "total": "201.91",
                                   "week": "16"
                                 },
-                                "win_probability": 0.9299999999999999
+                                "win_probability": 1
                               }
                             ]
                           },
@@ -31946,15 +31949,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "164.91",
+                                  "total": "198.21",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "253.40",
+                                  "total": "253.37",
                                   "week": "16"
                                 },
-                                "win_probability": 0.07000000000000006
+                                "win_probability": 0
                               }
                             ]
                           },
@@ -32064,7 +32067,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "196.02",
+                                  "total": "196.24",
                                   "week": "16"
                                 },
                                 "win_probability": 0.64
@@ -32160,7 +32163,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "175.80",
+                                  "total": "175.98",
                                   "week": "16"
                                 },
                                 "win_probability": 0.36
@@ -32273,10 +32276,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "227.54",
+                                  "total": "227.26",
                                   "week": "16"
                                 },
-                                "win_probability": 0.22999999999999998
+                                "win_probability": 0.24
                               }
                             ]
                           },
@@ -32364,15 +32367,15 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "189.97",
+                                  "total": "192.97",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "180.42",
+                                  "total": "180.48",
                                   "week": "16"
                                 },
-                                "win_probability": 0.77
+                                "win_probability": 0.76
                               }
                             ]
                           },
@@ -32479,12 +32482,12 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "145.46",
+                                  "total": "147.16",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "208.78",
+                                  "total": "208.82",
                                   "week": "16"
                                 },
                                 "win_probability": 0.01
@@ -32577,12 +32580,12 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "220.33",
+                                  "total": "222.33",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "203.49",
+                                  "total": "203.81",
                                   "week": "16"
                                 },
                                 "win_probability": 0.99
@@ -32690,12 +32693,12 @@
                               {
                                 "team_points": {
                                   "coverage_type": "week",
-                                  "total": "147.35",
+                                  "total": "153.89",
                                   "week": "16"
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "223.52",
+                                  "total": "223.35",
                                   "week": "16"
                                 },
                                 "win_probability": 0.01
@@ -32793,7 +32796,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "230.29",
+                                  "total": "230.01",
                                   "week": "16"
                                 },
                                 "win_probability": 0.99
@@ -32821,7 +32824,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "137.55893707275ms",
+        "time": "148.40793609619ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -32849,7 +32852,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1798357422",
+            "league_update_timestamp": "1798444041",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 16,
             "max_teams": "10",
@@ -34798,7 +34801,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "44.272899627686ms",
+        "time": "56.131839752197ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/settings"
       }
@@ -34826,7 +34829,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1798357422",
+            "league_update_timestamp": "1798444041",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 16,
             "max_teams": "10",
@@ -35949,7 +35952,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "87.997198104858ms",
+        "time": "107.47289657593ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -35977,7 +35980,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1798357422",
+            "league_update_timestamp": "1798444041",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 16,
             "max_teams": "10",
@@ -36846,7 +36849,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "76.658010482788ms",
+        "time": "84.285974502563ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/teams"
       }
@@ -36874,7 +36877,7 @@
             "league_id": "677429",
             "league_key": "470.l.677429",
             "league_type": "private",
-            "league_update_timestamp": "1798357422",
+            "league_update_timestamp": "1798444041",
             "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-avatar-football-trophy-kc-png_1721783527415.png",
             "matchup_week": 16,
             "max_teams": "10",
@@ -60316,7 +60319,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "106.66799545288ms",
+        "time": "99.407911300659ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
