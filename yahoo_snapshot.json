@@ -4,7 +4,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "344.57206726074ms",
+        "time": "333.20689201355ms",
         "users": {
           "0": {
             "user": [
@@ -1377,7 +1377,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "352.70595550537ms",
+        "time": "252.436876297ms",
         "users": {
           "0": {
             "user": [
@@ -3776,7 +3776,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:27:08.797542Z",
+  "generated_at": "2026-12-30T02:04:57.266294Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -3823,7 +3823,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "37.621974945068ms",
+        "time": "47.297954559326ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429"
       }
@@ -5918,7 +5918,7 @@
               }
             }
           ],
-          "time": "75.876951217651ms",
+          "time": "72.863817214966ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.1/roster"
         }
@@ -6834,9 +6834,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798508840
                           }
@@ -8261,7 +8259,7 @@
               }
             }
           ],
-          "time": "77.67391204834ms",
+          "time": "80.912828445435ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.10/roster"
         }
@@ -9189,9 +9187,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798502149
                           }
@@ -10615,7 +10611,7 @@
               }
             }
           ],
-          "time": "76.016187667847ms",
+          "time": "72.039127349854ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.2/roster"
         }
@@ -11051,9 +11047,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798504988
                           }
@@ -12747,7 +12741,7 @@
               }
             }
           ],
-          "time": "77.013969421387ms",
+          "time": "71.959018707275ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.3/roster"
         }
@@ -14979,7 +14973,7 @@
               }
             }
           ],
-          "time": "77.895164489746ms",
+          "time": "71.040153503418ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.4/roster"
         }
@@ -16682,9 +16676,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798504749
                           }
@@ -17087,7 +17079,7 @@
               }
             }
           ],
-          "time": "71.040868759155ms",
+          "time": "90.382814407349ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.5/roster"
         }
@@ -19150,7 +19142,7 @@
               }
             }
           ],
-          "time": "75.342893600464ms",
+          "time": "96.051216125488ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.6/roster"
         }
@@ -21374,7 +21366,7 @@
               }
             }
           ],
-          "time": "76.272010803223ms",
+          "time": "73.421001434326ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.7/roster"
         }
@@ -21854,6 +21846,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/28534"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Illness"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.28534"
                           },
                           {
@@ -21933,9 +21932,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798349100
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798586741
                           }
                         ],
                         {
@@ -22059,7 +22060,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798506096
+                            "player_notes_last_timestamp": 1798581563
                           }
                         ],
                         {
@@ -23533,7 +23534,7 @@
               }
             }
           ],
-          "time": "81.85887336731ms",
+          "time": "74.771881103516ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
         }
@@ -23723,9 +23724,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798506260
                           }
@@ -23887,8 +23886,8 @@
                             "url": "https://sports.yahoo.com/nfl/players/40065"
                           },
                           {
-                            "status": "Q",
-                            "status_full": "Questionable"
+                            "status": "IR",
+                            "status_full": "Injured Reserve"
                           },
                           {
                             "injury_note": "Knee"
@@ -23952,6 +23951,9 @@
                               },
                               {
                                 "position": "W/R/T"
+                              },
+                              {
+                                "position": "IR"
                               }
                             ]
                           },
@@ -23973,9 +23975,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798242305
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798588953
                           }
                         ],
                         {
@@ -24095,9 +24099,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798506596
                           }
@@ -24219,9 +24221,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798506245
                           }
@@ -25664,7 +25664,7 @@
               }
             }
           ],
-          "time": "72.305917739868ms",
+          "time": "83.527803421021ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.9/roster"
         }
@@ -27495,10 +27495,10 @@
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "245.38",
+                              "total": "246.32",
                               "week": 17
                             },
-                            "win_probability": 0.6
+                            "win_probability": 0.62
                           }
                         ]
                       },
@@ -27591,10 +27591,10 @@
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "222.21",
+                              "total": "219.69",
                               "week": 17
                             },
-                            "win_probability": 0.4
+                            "win_probability": 0.38
                           }
                         ]
                       },
@@ -29478,7 +29478,7 @@
             }
           }
         ],
-        "time": "465.16704559326ms",
+        "time": "499.36318397522ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/matchups"
       }
@@ -29958,6 +29958,13 @@
                           "url": "https://sports.yahoo.com/nfl/players/28534"
                         },
                         {
+                          "status": "Q",
+                          "status_full": "Questionable"
+                        },
+                        {
+                          "injury_note": "Illness"
+                        },
+                        {
                           "editorial_player_key": "nfl.p.28534"
                         },
                         {
@@ -30037,9 +30044,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1798349100
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798586741
                         }
                       ],
                       {
@@ -30163,7 +30172,7 @@
                           "has_recent_player_notes": 1
                         },
                         {
-                          "player_notes_last_timestamp": 1798506096
+                          "player_notes_last_timestamp": 1798581563
                         }
                       ],
                       {
@@ -31637,7 +31646,7 @@
             }
           }
         ],
-        "time": "81.85887336731ms",
+        "time": "74.771881103516ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -31783,10 +31792,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "187.12",
+                                  "total": "184.77",
                                   "week": "17"
                                 },
-                                "win_probability": 0.37
+                                "win_probability": 0.35
                               }
                             ]
                           },
@@ -31881,10 +31890,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "212.76",
+                                  "total": "213.12",
                                   "week": "17"
                                 },
-                                "win_probability": 0.63
+                                "win_probability": 0.65
                               }
                             ]
                           },
@@ -31994,7 +32003,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "195.22",
+                                  "total": "195.25",
                                   "week": "17"
                                 },
                                 "win_probability": 0.5
@@ -32090,7 +32099,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "194.70",
+                                  "total": "194.82",
                                   "week": "17"
                                 },
                                 "win_probability": 0.5
@@ -32203,10 +32212,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "216.60",
+                                  "total": "216.72",
                                   "week": "17"
                                 },
-                                "win_probability": 0.69
+                                "win_probability": 0.6799999999999999
                               }
                             ]
                           },
@@ -32299,10 +32308,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "179.68",
+                                  "total": "180.88",
                                   "week": "17"
                                 },
-                                "win_probability": 0.31000000000000005
+                                "win_probability": 0.32000000000000006
                               }
                             ]
                           },
@@ -32412,10 +32421,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "222.21",
+                                  "total": "219.69",
                                   "week": "17"
                                 },
-                                "win_probability": 0.4
+                                "win_probability": 0.38
                               }
                             ]
                           },
@@ -32513,10 +32522,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "245.38",
+                                  "total": "246.32",
                                   "week": "17"
                                 },
-                                "win_probability": 0.6
+                                "win_probability": 0.62
                               }
                             ]
                           },
@@ -32541,7 +32550,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "105.13496398926ms",
+        "time": "99.658012390137ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -34518,7 +34527,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "48.898935317993ms",
+        "time": "42.036056518555ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/settings"
       }
@@ -35669,7 +35678,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "91.033935546875ms",
+        "time": "94.240188598633ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -36566,7 +36575,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "75.18196105957ms",
+        "time": "70.989847183228ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/teams"
       }
@@ -60091,7 +60100,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "104.10118103027ms",
+        "time": "116.07193946838ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
