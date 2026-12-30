@@ -4,7 +4,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "575.54507255554ms",
+        "time": "451.34115219116ms",
         "users": {
           "0": {
             "user": [
@@ -1377,7 +1377,7 @@
       "fantasy_content": {
         "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
         "refresh_rate": "30",
-        "time": "405.85613250732ms",
+        "time": "277.98700332642ms",
         "users": {
           "0": {
             "user": [
@@ -3776,7 +3776,7 @@
       }
     }
   },
-  "generated_at": "2026-12-30T17:54:07.939175Z",
+  "generated_at": "2026-12-30T23:54:08.688569Z",
   "league_key": "470.l.677429",
   "platform": "yahoo",
   "resources": {
@@ -3823,7 +3823,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "40.760040283203ms",
+        "time": "41.998147964478ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429"
       }
@@ -4159,6 +4159,128 @@
                       "player": [
                         [
                           {
+                            "player_key": "470.p.42035"
+                          },
+                          {
+                            "player_id": "42035"
+                          },
+                          {
+                            "name": {
+                              "ascii_first": "Konata",
+                              "ascii_last": "Mumpfield",
+                              "first": "Konata",
+                              "full": "Konata Mumpfield",
+                              "last": "Mumpfield"
+                            }
+                          },
+                          {
+                            "url": "https://sports.yahoo.com/nfl/players/42035"
+                          },
+                          {
+                            "editorial_player_key": "nfl.p.42035"
+                          },
+                          {
+                            "editorial_team_key": "nfl.t.14"
+                          },
+                          {
+                            "editorial_team_full_name": "Los Angeles Rams"
+                          },
+                          {
+                            "editorial_team_abbr": "LAR"
+                          },
+                          {
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/la-rams/"
+                          },
+                          {
+                            "bye_weeks": {
+                              "week": "11"
+                            }
+                          },
+                          {
+                            "is_keeper": {
+                              "cost": false,
+                              "kept": false,
+                              "status": false
+                            }
+                          },
+                          {
+                            "uniform_number": "4"
+                          },
+                          {
+                            "display_position": "WR"
+                          },
+                          {
+                            "headshot": {
+                              "size": "small",
+                              "url": "https://s.yimg.com/iu/api/res/1.2/IQ73LpU3qlOGbLdLq0vf3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42035.2.png"
+                            },
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/IQ73LpU3qlOGbLdLq0vf3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42035.2.png"
+                          },
+                          {
+                            "is_undroppable": "0"
+                          },
+                          {
+                            "position_type": "O"
+                          },
+                          {
+                            "primary_position": "WR"
+                          },
+                          {
+                            "eligible_positions": [
+                              {
+                                "position": "WR"
+                              },
+                              {
+                                "position": "W/T"
+                              },
+                              {
+                                "position": "W/R/T"
+                              }
+                            ]
+                          },
+                          {
+                            "eligible_positions_to_add": [
+                              {
+                                "position": "QB"
+                              },
+                              {
+                                "position": "RB"
+                              },
+                              {
+                                "position": "TE"
+                              }
+                            ]
+                          },
+                          [],
+                          [],
+                          {
+                            "has_player_notes": 1
+                          },
+                          [],
+                          {
+                            "player_notes_last_timestamp": 1798265985
+                          }
+                        ],
+                        {
+                          "selected_position": [
+                            {
+                              "coverage_type": "week",
+                              "week": "17"
+                            },
+                            {
+                              "position": "BN"
+                            },
+                            {
+                              "is_flex": 0
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    "11": {
+                      "player": [
+                        [
+                          {
                             "player_key": "470.p.34320"
                           },
                           {
@@ -4274,7 +4396,7 @@
                         }
                       ]
                     },
-                    "11": {
+                    "12": {
                       "player": [
                         [
                           {
@@ -4393,7 +4515,7 @@
                         }
                       ]
                     },
-                    "12": {
+                    "13": {
                       "player": [
                         [
                           {
@@ -4491,128 +4613,6 @@
                           [],
                           {
                             "player_notes_last_timestamp": 1798265742
-                          }
-                        ],
-                        {
-                          "selected_position": [
-                            {
-                              "coverage_type": "week",
-                              "week": "17"
-                            },
-                            {
-                              "position": "BN"
-                            },
-                            {
-                              "is_flex": 0
-                            }
-                          ]
-                        }
-                      ]
-                    },
-                    "13": {
-                      "player": [
-                        [
-                          {
-                            "player_key": "470.p.42697"
-                          },
-                          {
-                            "player_id": "42697"
-                          },
-                          {
-                            "name": {
-                              "ascii_first": "Caleb",
-                              "ascii_last": "Douglas",
-                              "first": "Caleb",
-                              "full": "Caleb Douglas",
-                              "last": "Douglas"
-                            }
-                          },
-                          {
-                            "url": "https://sports.yahoo.com/nfl/players/42697"
-                          },
-                          {
-                            "editorial_player_key": "nfl.p.42697"
-                          },
-                          {
-                            "editorial_team_key": "nfl.t.15"
-                          },
-                          {
-                            "editorial_team_full_name": "Miami Dolphins"
-                          },
-                          {
-                            "editorial_team_abbr": "Mia"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/miami/"
-                          },
-                          {
-                            "bye_weeks": {
-                              "week": "6"
-                            }
-                          },
-                          {
-                            "is_keeper": {
-                              "cost": false,
-                              "kept": false,
-                              "status": false
-                            }
-                          },
-                          {
-                            "uniform_number": "7"
-                          },
-                          {
-                            "display_position": "WR"
-                          },
-                          {
-                            "headshot": {
-                              "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/drpU_fdv.iExZvFQnA9v1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42697.2.png"
-                            },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/drpU_fdv.iExZvFQnA9v1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42697.2.png"
-                          },
-                          {
-                            "is_undroppable": "0"
-                          },
-                          {
-                            "position_type": "O"
-                          },
-                          {
-                            "primary_position": "WR"
-                          },
-                          {
-                            "eligible_positions": [
-                              {
-                                "position": "WR"
-                              },
-                              {
-                                "position": "W/T"
-                              },
-                              {
-                                "position": "W/R/T"
-                              }
-                            ]
-                          },
-                          {
-                            "eligible_positions_to_add": [
-                              {
-                                "position": "QB"
-                              },
-                              {
-                                "position": "RB"
-                              },
-                              {
-                                "position": "TE"
-                              }
-                            ]
-                          },
-                          [],
-                          [],
-                          {
-                            "has_player_notes": 1
-                          },
-                          [],
-                          {
-                            "player_notes_last_timestamp": 1798411359
                           }
                         ],
                         {
@@ -4945,41 +4945,41 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.40707"
+                            "player_key": "470.p.40981"
                           },
                           {
-                            "player_id": "40707"
+                            "player_id": "40981"
                           },
                           {
                             "name": {
-                              "ascii_first": "Emanuel",
-                              "ascii_last": "Wilson",
-                              "first": "Emanuel",
-                              "full": "Emanuel Wilson",
-                              "last": "Wilson"
+                              "ascii_first": "Braelon",
+                              "ascii_last": "Allen",
+                              "first": "Braelon",
+                              "full": "Braelon Allen",
+                              "last": "Allen"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/40707"
+                            "url": "https://sports.yahoo.com/nfl/players/40981"
                           },
                           {
-                            "editorial_player_key": "nfl.p.40707"
+                            "editorial_player_key": "nfl.p.40981"
                           },
                           {
-                            "editorial_team_key": "nfl.t.26"
+                            "editorial_team_key": "nfl.t.20"
                           },
                           {
-                            "editorial_team_full_name": "Seattle Seahawks"
+                            "editorial_team_full_name": "New York Jets"
                           },
                           {
-                            "editorial_team_abbr": "Sea"
+                            "editorial_team_abbr": "NYJ"
                           },
                           {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/seattle/"
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/ny-jets/"
                           },
                           {
                             "bye_weeks": {
-                              "week": "11"
+                              "week": "13"
                             }
                           },
                           {
@@ -4990,7 +4990,7 @@
                             }
                           },
                           {
-                            "uniform_number": "23"
+                            "uniform_number": "0"
                           },
                           {
                             "display_position": "RB"
@@ -4998,9 +4998,9 @@
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/uwIAfAUBowK9fnRyNL9IAw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40707.1.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/44krz6SBfyvO2QoseAeVCQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/40981.1.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/uwIAfAUBowK9fnRyNL9IAw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40707.1.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/44krz6SBfyvO2QoseAeVCQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/40981.1.png"
                           },
                           {
                             "is_undroppable": "0"
@@ -5041,7 +5041,7 @@
                           },
                           [],
                           {
-                            "player_notes_last_timestamp": 1798265420
+                            "player_notes_last_timestamp": 1798408217
                           }
                         ],
                         {
@@ -5283,9 +5283,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798434620
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798667341
                           }
                         ],
                         {
@@ -5552,41 +5554,41 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.40981"
+                            "player_key": "470.p.42697"
                           },
                           {
-                            "player_id": "40981"
+                            "player_id": "42697"
                           },
                           {
                             "name": {
-                              "ascii_first": "Braelon",
-                              "ascii_last": "Allen",
-                              "first": "Braelon",
-                              "full": "Braelon Allen",
-                              "last": "Allen"
+                              "ascii_first": "Caleb",
+                              "ascii_last": "Douglas",
+                              "first": "Caleb",
+                              "full": "Caleb Douglas",
+                              "last": "Douglas"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/40981"
+                            "url": "https://sports.yahoo.com/nfl/players/42697"
                           },
                           {
-                            "editorial_player_key": "nfl.p.40981"
+                            "editorial_player_key": "nfl.p.42697"
                           },
                           {
-                            "editorial_team_key": "nfl.t.20"
+                            "editorial_team_key": "nfl.t.15"
                           },
                           {
-                            "editorial_team_full_name": "New York Jets"
+                            "editorial_team_full_name": "Miami Dolphins"
                           },
                           {
-                            "editorial_team_abbr": "NYJ"
+                            "editorial_team_abbr": "Mia"
                           },
                           {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/ny-jets/"
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/miami/"
                           },
                           {
                             "bye_weeks": {
-                              "week": "13"
+                              "week": "6"
                             }
                           },
                           {
@@ -5597,17 +5599,17 @@
                             }
                           },
                           {
-                            "uniform_number": "0"
+                            "uniform_number": "7"
                           },
                           {
-                            "display_position": "RB"
+                            "display_position": "WR"
                           },
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/44krz6SBfyvO2QoseAeVCQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/40981.1.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/drpU_fdv.iExZvFQnA9v1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42697.2.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/44krz6SBfyvO2QoseAeVCQ--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08212026/40981.1.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/drpU_fdv.iExZvFQnA9v1Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42697.2.png"
                           },
                           {
                             "is_undroppable": "0"
@@ -5616,12 +5618,15 @@
                             "position_type": "O"
                           },
                           {
-                            "primary_position": "RB"
+                            "primary_position": "WR"
                           },
                           {
                             "eligible_positions": [
                               {
-                                "position": "RB"
+                                "position": "WR"
+                              },
+                              {
+                                "position": "W/T"
                               },
                               {
                                 "position": "W/R/T"
@@ -5634,7 +5639,7 @@
                                 "position": "QB"
                               },
                               {
-                                "position": "WR"
+                                "position": "RB"
                               },
                               {
                                 "position": "TE"
@@ -5648,7 +5653,7 @@
                           },
                           [],
                           {
-                            "player_notes_last_timestamp": 1798408217
+                            "player_notes_last_timestamp": 1798411359
                           }
                         ],
                         {
@@ -5790,37 +5795,37 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.42035"
+                            "player_key": "470.p.40707"
                           },
                           {
-                            "player_id": "42035"
+                            "player_id": "40707"
                           },
                           {
                             "name": {
-                              "ascii_first": "Konata",
-                              "ascii_last": "Mumpfield",
-                              "first": "Konata",
-                              "full": "Konata Mumpfield",
-                              "last": "Mumpfield"
+                              "ascii_first": "Emanuel",
+                              "ascii_last": "Wilson",
+                              "first": "Emanuel",
+                              "full": "Emanuel Wilson",
+                              "last": "Wilson"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/42035"
+                            "url": "https://sports.yahoo.com/nfl/players/40707"
                           },
                           {
-                            "editorial_player_key": "nfl.p.42035"
+                            "editorial_player_key": "nfl.p.40707"
                           },
                           {
-                            "editorial_team_key": "nfl.t.14"
+                            "editorial_team_key": "nfl.t.26"
                           },
                           {
-                            "editorial_team_full_name": "Los Angeles Rams"
+                            "editorial_team_full_name": "Seattle Seahawks"
                           },
                           {
-                            "editorial_team_abbr": "LAR"
+                            "editorial_team_abbr": "Sea"
                           },
                           {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/la-rams/"
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/seattle/"
                           },
                           {
                             "bye_weeks": {
@@ -5835,17 +5840,17 @@
                             }
                           },
                           {
-                            "uniform_number": "4"
+                            "uniform_number": "23"
                           },
                           {
-                            "display_position": "WR"
+                            "display_position": "RB"
                           },
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/IQ73LpU3qlOGbLdLq0vf3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42035.2.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/uwIAfAUBowK9fnRyNL9IAw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40707.1.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/IQ73LpU3qlOGbLdLq0vf3w--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/42035.2.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/uwIAfAUBowK9fnRyNL9IAw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40707.1.png"
                           },
                           {
                             "is_undroppable": "0"
@@ -5854,15 +5859,12 @@
                             "position_type": "O"
                           },
                           {
-                            "primary_position": "WR"
+                            "primary_position": "RB"
                           },
                           {
                             "eligible_positions": [
                               {
-                                "position": "WR"
-                              },
-                              {
-                                "position": "W/T"
+                                "position": "RB"
                               },
                               {
                                 "position": "W/R/T"
@@ -5875,7 +5877,7 @@
                                 "position": "QB"
                               },
                               {
-                                "position": "RB"
+                                "position": "WR"
                               },
                               {
                                 "position": "TE"
@@ -5889,7 +5891,7 @@
                           },
                           [],
                           {
-                            "player_notes_last_timestamp": 1798265985
+                            "player_notes_last_timestamp": 1798265420
                           }
                         ],
                         {
@@ -5918,7 +5920,7 @@
               }
             }
           ],
-          "time": "72.027921676636ms",
+          "time": "85.872888565063ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.1/roster"
         }
@@ -7496,7 +7498,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798567157
+                            "player_notes_last_timestamp": 1798660387
                           }
                         ],
                         {
@@ -8257,7 +8259,7 @@
               }
             }
           ],
-          "time": "79.779148101807ms",
+          "time": "77.001810073853ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.10/roster"
         }
@@ -9096,8 +9098,8 @@
                             "url": "https://sports.yahoo.com/nfl/players/42655"
                           },
                           {
-                            "status": "IR",
-                            "status_full": "Injured Reserve"
+                            "status": "IR-R",
+                            "status_full": "Injured Reserve - Designated for Return"
                           },
                           {
                             "injury_note": "Ankle"
@@ -9185,9 +9187,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798502149
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798659451
                           }
                         ],
                         {
@@ -9960,9 +9964,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798520615
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798669384
                           }
                         ],
                         {
@@ -10607,7 +10613,7 @@
               }
             }
           ],
-          "time": "82.093000411987ms",
+          "time": "74.634075164795ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.2/roster"
         }
@@ -11043,9 +11049,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798504988
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798659781
                           }
                         ],
                         {
@@ -11766,13 +11774,6 @@
                             "url": "https://sports.yahoo.com/nfl/players/40059"
                           },
                           {
-                            "status": "Q",
-                            "status_full": "Questionable"
-                          },
-                          {
-                            "injury_note": "Hip"
-                          },
-                          {
                             "editorial_player_key": "nfl.p.40059"
                           },
                           {
@@ -11853,7 +11854,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798568260
+                            "player_notes_last_timestamp": 1798669138
                           }
                         ],
                         {
@@ -12260,6 +12261,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/33398"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Calf"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.33398"
                           },
                           {
@@ -12339,9 +12347,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798175494
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798672140
                           }
                         ],
                         {
@@ -12626,6 +12636,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/41006"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Ribs"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.41006"
                           },
                           {
@@ -12706,7 +12723,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798568069
+                            "player_notes_last_timestamp": 1798670891
                           }
                         ],
                         {
@@ -12735,7 +12752,7 @@
               }
             }
           ],
-          "time": "79.453945159912ms",
+          "time": "79.239845275879ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.3/roster"
         }
@@ -13087,6 +13104,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/33508"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Knee"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.33508"
                           },
                           {
@@ -13163,9 +13187,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798417646
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798671602
                           }
                         ],
                         {
@@ -14791,9 +14817,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798465311
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798659974
                           }
                         ],
                         {
@@ -14917,9 +14945,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798481740
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798663531
                           }
                         ],
                         {
@@ -14948,7 +14978,7 @@
               }
             }
           ],
-          "time": "84.573984146118ms",
+          "time": "76.333045959473ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.4/roster"
         }
@@ -15388,7 +15418,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798650975
+                            "player_notes_last_timestamp": 1798665408
                           }
                         ],
                         {
@@ -16278,9 +16308,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798417637
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798668019
                           }
                         ],
                         {
@@ -16651,9 +16683,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798504749
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798659607
                           }
                         ],
                         {
@@ -17054,7 +17088,7 @@
               }
             }
           ],
-          "time": "89.053869247437ms",
+          "time": "74.46813583374ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.5/roster"
         }
@@ -19117,7 +19151,7 @@
               }
             }
           ],
-          "time": "79.555034637451ms",
+          "time": "74.375152587891ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.6/roster"
         }
@@ -19555,9 +19589,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798475929
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798666451
                           }
                         ],
                         {
@@ -19714,6 +19750,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/41969"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Ankle"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.41969"
                           },
                           {
@@ -19790,9 +19833,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798416634
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798671450
                           }
                         ],
                         {
@@ -19922,9 +19967,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798479316
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798664427
                           }
                         ],
                         {
@@ -20453,9 +20500,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798522800
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798669884
                           }
                         ],
                         {
@@ -21192,9 +21241,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798483223
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798667048
                           }
                         ],
                         {
@@ -21339,7 +21390,7 @@
               }
             }
           ],
-          "time": "73.582172393799ms",
+          "time": "78.259944915771ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.7/roster"
         }
@@ -21909,7 +21960,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798586741
+                            "player_notes_last_timestamp": 1798666834
                           }
                         ],
                         {
@@ -22033,7 +22084,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798581563
+                            "player_notes_last_timestamp": 1798661069
                           }
                         ],
                         {
@@ -22893,6 +22944,13 @@
                             "url": "https://sports.yahoo.com/nfl/players/34010"
                           },
                           {
+                            "status": "Q",
+                            "status_full": "Questionable"
+                          },
+                          {
+                            "injury_note": "Knee"
+                          },
+                          {
                             "editorial_player_key": "nfl.p.34010"
                           },
                           {
@@ -22972,9 +23030,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798413038
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798670666
                           }
                         ],
                         {
@@ -23479,7 +23539,7 @@
                             "has_recent_player_notes": 1
                           },
                           {
-                            "player_notes_last_timestamp": 1798648672
+                            "player_notes_last_timestamp": 1798648878
                           }
                         ],
                         {
@@ -23511,7 +23571,7 @@
               }
             }
           ],
-          "time": "93.37592124939ms",
+          "time": "84.596872329712ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
         }
@@ -24241,8 +24301,8 @@
                             "url": "https://sports.yahoo.com/nfl/players/41825"
                           },
                           {
-                            "status": "O",
-                            "status_full": "Out"
+                            "status": "IR",
+                            "status_full": "Injured Reserve"
                           },
                           {
                             "injury_note": "Shoulder - AC Joint"
@@ -24324,9 +24384,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798488156
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798665750
                           }
                         ],
                         {
@@ -24430,9 +24492,7 @@
                           {
                             "has_player_notes": 1
                           },
-                          {
-                            "has_recent_player_notes": 1
-                          },
+                          [],
                           {
                             "player_notes_last_timestamp": 1798568368
                           }
@@ -24661,41 +24721,41 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.41010"
+                            "player_key": "470.p.40055"
                           },
                           {
-                            "player_id": "41010"
+                            "player_id": "40055"
                           },
                           {
                             "name": {
-                              "ascii_first": "Jaylen",
-                              "ascii_last": "Wright",
-                              "first": "Jaylen",
-                              "full": "Jaylen Wright",
-                              "last": "Wright"
+                              "ascii_first": "Bijan",
+                              "ascii_last": "Robinson",
+                              "first": "Bijan",
+                              "full": "Bijan Robinson",
+                              "last": "Robinson"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/41010"
+                            "url": "https://sports.yahoo.com/nfl/players/40055"
                           },
                           {
-                            "editorial_player_key": "nfl.p.41010"
+                            "editorial_player_key": "nfl.p.40055"
                           },
                           {
-                            "editorial_team_key": "nfl.t.15"
+                            "editorial_team_key": "nfl.t.1"
                           },
                           {
-                            "editorial_team_full_name": "Miami Dolphins"
+                            "editorial_team_full_name": "Atlanta Falcons"
                           },
                           {
-                            "editorial_team_abbr": "Mia"
+                            "editorial_team_abbr": "Atl"
                           },
                           {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/miami/"
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/atlanta/"
                           },
                           {
                             "bye_weeks": {
-                              "week": "6"
+                              "week": "11"
                             }
                           },
                           {
@@ -24706,7 +24766,7 @@
                             }
                           },
                           {
-                            "uniform_number": "5"
+                            "uniform_number": "7"
                           },
                           {
                             "display_position": "RB"
@@ -24714,12 +24774,12 @@
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/kbCgoTeN7572CZFiN7MHjg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/41010.2.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/V5nNwT6sRKYHH3N.NzXTlw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40055.1.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/kbCgoTeN7572CZFiN7MHjg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/41010.2.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/V5nNwT6sRKYHH3N.NzXTlw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40055.1.png"
                           },
                           {
-                            "is_undroppable": "0"
+                            "is_undroppable": "1"
                           },
                           {
                             "position_type": "O"
@@ -24755,9 +24815,11 @@
                           {
                             "has_player_notes": 1
                           },
-                          [],
                           {
-                            "player_notes_last_timestamp": 1798478458
+                            "has_recent_player_notes": 1
+                          },
+                          {
+                            "player_notes_last_timestamp": 1798665106
                           }
                         ],
                         {
@@ -25387,48 +25449,41 @@
                       "player": [
                         [
                           {
-                            "player_key": "470.p.40055"
+                            "player_key": "470.p.41010"
                           },
                           {
-                            "player_id": "40055"
+                            "player_id": "41010"
                           },
                           {
                             "name": {
-                              "ascii_first": "Bijan",
-                              "ascii_last": "Robinson",
-                              "first": "Bijan",
-                              "full": "Bijan Robinson",
-                              "last": "Robinson"
+                              "ascii_first": "Jaylen",
+                              "ascii_last": "Wright",
+                              "first": "Jaylen",
+                              "full": "Jaylen Wright",
+                              "last": "Wright"
                             }
                           },
                           {
-                            "url": "https://sports.yahoo.com/nfl/players/40055"
+                            "url": "https://sports.yahoo.com/nfl/players/41010"
                           },
                           {
-                            "status": "Q",
-                            "status_full": "Questionable"
+                            "editorial_player_key": "nfl.p.41010"
                           },
                           {
-                            "injury_note": "Knee"
+                            "editorial_team_key": "nfl.t.15"
                           },
                           {
-                            "editorial_player_key": "nfl.p.40055"
+                            "editorial_team_full_name": "Miami Dolphins"
                           },
                           {
-                            "editorial_team_key": "nfl.t.1"
+                            "editorial_team_abbr": "Mia"
                           },
                           {
-                            "editorial_team_full_name": "Atlanta Falcons"
-                          },
-                          {
-                            "editorial_team_abbr": "Atl"
-                          },
-                          {
-                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/atlanta/"
+                            "editorial_team_url": "https://sports.yahoo.com/nfl/teams/miami/"
                           },
                           {
                             "bye_weeks": {
-                              "week": "11"
+                              "week": "6"
                             }
                           },
                           {
@@ -25439,7 +25494,7 @@
                             }
                           },
                           {
-                            "uniform_number": "7"
+                            "uniform_number": "5"
                           },
                           {
                             "display_position": "RB"
@@ -25447,12 +25502,12 @@
                           {
                             "headshot": {
                               "size": "small",
-                              "url": "https://s.yimg.com/iu/api/res/1.2/V5nNwT6sRKYHH3N.NzXTlw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40055.1.png"
+                              "url": "https://s.yimg.com/iu/api/res/1.2/kbCgoTeN7572CZFiN7MHjg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/41010.2.png"
                             },
-                            "image_url": "https://s.yimg.com/iu/api/res/1.2/V5nNwT6sRKYHH3N.NzXTlw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08112026/40055.1.png"
+                            "image_url": "https://s.yimg.com/iu/api/res/1.2/kbCgoTeN7572CZFiN7MHjg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nfl_cutout/players_l/08192026/41010.2.png"
                           },
                           {
-                            "is_undroppable": "1"
+                            "is_undroppable": "0"
                           },
                           {
                             "position_type": "O"
@@ -25488,11 +25543,9 @@
                           {
                             "has_player_notes": 1
                           },
+                          [],
                           {
-                            "has_recent_player_notes": 1
-                          },
-                          {
-                            "player_notes_last_timestamp": 1798652932
+                            "player_notes_last_timestamp": 1798478458
                           }
                         ],
                         {
@@ -25643,7 +25696,7 @@
               }
             }
           ],
-          "time": "89.683055877686ms",
+          "time": "77.353954315186ms",
           "xml:lang": "en-US",
           "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.9/roster"
         }
@@ -27474,7 +27527,7 @@
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "246.31",
+                              "total": "245.20",
                               "week": 17
                             },
                             "win_probability": 0.62
@@ -27570,7 +27623,7 @@
                             },
                             "team_projected_points": {
                               "coverage_type": "week",
-                              "total": "218.97",
+                              "total": "217.94",
                               "week": 17
                             },
                             "win_probability": 0.38
@@ -29457,7 +29510,7 @@
             }
           }
         ],
-        "time": "498.31104278564ms",
+        "time": "535.79807281494ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/matchups"
       }
@@ -30027,7 +30080,7 @@
                           "has_recent_player_notes": 1
                         },
                         {
-                          "player_notes_last_timestamp": 1798586741
+                          "player_notes_last_timestamp": 1798666834
                         }
                       ],
                       {
@@ -30151,7 +30204,7 @@
                           "has_recent_player_notes": 1
                         },
                         {
-                          "player_notes_last_timestamp": 1798581563
+                          "player_notes_last_timestamp": 1798661069
                         }
                       ],
                       {
@@ -31011,6 +31064,13 @@
                           "url": "https://sports.yahoo.com/nfl/players/34010"
                         },
                         {
+                          "status": "Q",
+                          "status_full": "Questionable"
+                        },
+                        {
+                          "injury_note": "Knee"
+                        },
+                        {
                           "editorial_player_key": "nfl.p.34010"
                         },
                         {
@@ -31090,9 +31150,11 @@
                         {
                           "has_player_notes": 1
                         },
-                        [],
                         {
-                          "player_notes_last_timestamp": 1798413038
+                          "has_recent_player_notes": 1
+                        },
+                        {
+                          "player_notes_last_timestamp": 1798670666
                         }
                       ],
                       {
@@ -31597,7 +31659,7 @@
                           "has_recent_player_notes": 1
                         },
                         {
-                          "player_notes_last_timestamp": 1798648672
+                          "player_notes_last_timestamp": 1798648878
                         }
                       ],
                       {
@@ -31629,7 +31691,7 @@
             }
           }
         ],
-        "time": "93.37592124939ms",
+        "time": "84.596872329712ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/team/470.l.677429.t.8/roster"
       }
@@ -31775,10 +31837,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "184.21",
+                                  "total": "193.40",
                                   "week": "17"
                                 },
-                                "win_probability": 0.35
+                                "win_probability": 0.32999999999999996
                               }
                             ]
                           },
@@ -31873,10 +31935,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "213.58",
+                                  "total": "229.14",
                                   "week": "17"
                                 },
-                                "win_probability": 0.65
+                                "win_probability": 0.67
                               }
                             ]
                           },
@@ -31986,10 +32048,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "195.08",
+                                  "total": "193.26",
                                   "week": "17"
                                 },
-                                "win_probability": 0.51
+                                "win_probability": 0.5700000000000001
                               }
                             ]
                           },
@@ -32082,10 +32144,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "193.65",
+                                  "total": "179.71",
                                   "week": "17"
                                 },
-                                "win_probability": 0.49
+                                "win_probability": 0.42999999999999994
                               }
                             ]
                           },
@@ -32195,10 +32257,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "216.02",
+                                  "total": "216.22",
                                   "week": "17"
                                 },
-                                "win_probability": 0.6799999999999999
+                                "win_probability": 0.67
                               }
                             ]
                           },
@@ -32291,10 +32353,10 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "180.59",
+                                  "total": "183.45",
                                   "week": "17"
                                 },
-                                "win_probability": 0.32000000000000006
+                                "win_probability": 0.32999999999999996
                               }
                             ]
                           },
@@ -32404,7 +32466,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "218.97",
+                                  "total": "217.94",
                                   "week": "17"
                                 },
                                 "win_probability": 0.38
@@ -32505,7 +32567,7 @@
                                 },
                                 "team_projected_points": {
                                   "coverage_type": "week",
-                                  "total": "246.31",
+                                  "total": "245.20",
                                   "week": "17"
                                 },
                                 "win_probability": 0.62
@@ -32533,7 +32595,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "108.09803009033ms",
+        "time": "118.25895309448ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/scoreboard"
       }
@@ -34510,7 +34572,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "49.554109573364ms",
+        "time": "42.145013809204ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/settings"
       }
@@ -35661,7 +35723,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "91.490983963013ms",
+        "time": "111.71197891235ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/standings"
       }
@@ -36558,7 +36620,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "76.176166534424ms",
+        "time": "82.198858261108ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/teams"
       }
@@ -60755,7 +60817,7 @@
           }
         ],
         "refresh_rate": "30",
-        "time": "120.4628944397ms",
+        "time": "104.98690605164ms",
         "xml:lang": "en-US",
         "yahoo:uri": "/fantasy/v2/league/470.l.677429/transactions"
       }
